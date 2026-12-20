@@ -1,0 +1,74 @@
+{
+  "video_id": "LIogE6VcqhA",
+  "url": "https://www.youtube.com/watch?v=LIogE6VcqhA",
+  "title": "🔴 Neend Aa Rahi Hai Fir Bhi Compi 😭 | Solo Queue Mumbai Server | VALORANT LIVE | Leo Playz",
+  "uploader": "Leo playz",
+  "duration_sec": 14778.0,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "recommended_start_sec": 4684.0,
+  "recommended_duration_sec": 900.0,
+  "probes": [
+    {
+      "timestamp_sec": 4729.0,
+      "timestamp_hms": "01:18:49",
+      "fraction": 0.32,
+      "frame_path": "test_data/probes/probe_LIogE6VcqhA_02_32pct_4729s.jpg",
+      "gameplay_score": 10.0,
+      "mm_edge_density": 0.0723,
+      "top_bright_ratio": 0.0633,
+      "bot_bright_ratio": 0.0688,
+      "center_std": 45.64,
+      "sat_mean": 56.44
+    },
+    {
+      "timestamp_sec": 2660.0,
+      "timestamp_hms": "44:20",
+      "fraction": 0.18,
+      "frame_path": "test_data/probes/probe_LIogE6VcqhA_01_18pct_2660s.jpg",
+      "gameplay_score": 7.5,
+      "mm_edge_density": 0.0991,
+      "top_bright_ratio": 0.1789,
+      "bot_bright_ratio": 0.0521,
+      "center_std": 23.14,
+      "sat_mean": 79.16
+    },
+    {
+      "timestamp_sec": 6797.9,
+      "timestamp_hms": "01:53:18",
+      "fraction": 0.46,
+      "frame_path": "test_data/probes/probe_LIogE6VcqhA_03_46pct_6797s.jpg",
+      "gameplay_score": 7.5,
+      "mm_edge_density": 0.0932,
+      "top_bright_ratio": 0.977,
+      "bot_bright_ratio": 0.0622,
+      "center_std": 37.42,
+      "sat_mean": 56.6
+    },
+    {
+      "timestamp_sec": 8866.8,
+      "timestamp_hms": "02:27:47",
+      "fraction": 0.6,
+      "frame_path": "test_data/probes/probe_LIogE6VcqhA_04_60pct_8866s.jpg",
+      "gameplay_score": 5.0,
+      "mm_edge_density": 0.0865,
+      "top_bright_ratio": 0.0062,
+      "bot_bright_ratio": 0.0018,
+      "center_std": 31.43,
+      "sat_mean": 132.75
+    },
+    {
+      "timestamp_sec": 10935.7,
+      "timestamp_hms": "03:02:16",
+      "fraction": 0.74,
+      "frame_path": "test_data/probes/probe_LIogE6VcqhA_05_74pct_10935s.jpg",
+      "gameplay_score": 5.0,
+      "mm_edge_density": 0.0887,
+      "top_bright_ratio": 0.0099,
+      "bot_bright_ratio": 0.0,
+      "center_std": 36.97,
+      "sat_mean": 110.01
+    }
+  ]
+}

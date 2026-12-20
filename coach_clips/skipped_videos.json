@@ -1,0 +1,22 @@
+{
+  "skipped": [
+    {
+      "seed_id": "ZASKO_300MS",
+      "coach": "zasko III",
+      "url": "https://www.youtube.com/watch?v=7Dr_HfOzNQc",
+      "reason": "download_failed: ERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "seed_id": "CHAR_MOVEMENT",
+      "coach": "CHARLATAN",
+      "url": "https://www.youtube.com/watch?v=-xDly_9FAzs",
+      "reason": "download_failed: ERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "seed_id": "ZASKO_TRACE",
+      "coach": "zasko III",
+      "url": "https://www.youtube.com/watch?v=w_ao9DAeZyc",
+      "reason": "download_failed: ERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    }
+  ]
+}

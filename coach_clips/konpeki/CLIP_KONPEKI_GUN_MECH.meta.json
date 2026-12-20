@@ -1,0 +1,26 @@
+{
+  "clip_id": "CLIP_KONPEKI_GUN_MECH",
+  "coach": "Konpeki",
+  "title": "ALL Valorant Gun Mechanics in 33 Minutes (No BS)",
+  "source_url": "https://www.youtube.com/watch?v=1y2R4aTY4l8",
+  "start_sec": 1218.0,
+  "end_sec": 1290.0,
+  "duration_sec": 72.0,
+  "local_path": "coach_clips/konpeki/CLIP_KONPEKI_GUN_MECH.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M04_INSTA_CROUCH_BEFORE_TAG",
+    "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+  ],
+  "drills": [
+    "D05_UNBIND_CROUCH_2SS_DM",
+    "D13_BUY_PHASE_CHECKLIST"
+  ],
+  "tags": [
+    "weapons",
+    "gunfight_hygiene",
+    "crouch_spray"
+  ],
+  "transcript_excerpt": "Chapter: phantom and vandal choice",
+  "verified_ffprobe": true
+}

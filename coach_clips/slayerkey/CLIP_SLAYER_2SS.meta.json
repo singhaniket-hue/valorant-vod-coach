@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_SLAYER_2SS",
+  "coach": "Slayerkey",
+  "title": "The fighting style I teach every student",
+  "source_url": "https://www.youtube.com/shorts/-DcRjrkWOWI",
+  "start_sec": 0.0,
+  "end_sec": 28.0,
+  "duration_sec": 28.0,
+  "local_path": "coach_clips/slayerkey/CLIP_SLAYER_2SS.mp4",
+  "clip_type": "drill_demo",
+  "mistakes": [
+    "M04_INSTA_CROUCH_BEFORE_TAG"
+  ],
+  "drills": [
+    "D05_UNBIND_CROUCH_2SS_DM"
+  ],
+  "tags": [
+    "2ss",
+    "gunfight_hygiene"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

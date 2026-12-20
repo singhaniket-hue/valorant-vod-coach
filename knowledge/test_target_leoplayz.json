@@ -1,0 +1,33 @@
+{
+  "channel_handle": "@leoplayz2817",
+  "channel_streams_url": "https://www.youtube.com/@leoplayz2817/streams",
+  "channel_videos_url": "https://www.youtube.com/@leoplayz2817/videos",
+  "verified_fallback_streams": [
+    {
+      "url": "https://www.youtube.com/watch?v=QLVT8uEoBDI",
+      "title": "Valorant Live on My Laptop | Low FPS, Small Lobby",
+      "notes": "Recent Nov 2026 Valorant livestream. May have lower FPS or laptop stream overlay; calibrate ROIs carefully."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FxH1w_MKUUs",
+      "title": "Valorant Live | Jo bhi dikhega pel dunga",
+      "notes": "Full desktop Valorant livestream (Ryzen 7800X3D + RTX 4070) — high FPS fallback if latest laptop stream is unavailable or low-res."
+    }
+  ],
+  "test_slice_policy": {
+    "target_duration_minutes": [
+      12,
+      18
+    ],
+    "target_rounds_min": 5,
+    "target_rounds_max": 10,
+    "avoid_downloading_full_stream": true,
+    "how_to_find_active_match": [
+      "1. Run yt-dlp --flat-playlist --dump-json on channel_streams_url (or fallback URLs) to get duration and verify public availability.",
+      "2. Download 1-frame probes (or quick low-res storyboard / 1-second slices) at 15%, 30%, 50% of stream duration using ffmpeg/yt-dlp to find a timestamp where an active Valorant competitive/unrated round is in progress (HUD score + minimap + weapon visible, NOT lobby/agent select).",
+      "3. Back up ~60s to the nearest clean round boundary and download a 12-to-18 minute slice (<=1080p, 30-60fps MP4) to test_data/leoplayz_test_vod.mp4 using yt-dlp --download-sections.",
+      "4. Record exact source URL and stream timestamp offset in test_data/test_vod_meta.json."
+    ],
+    "default_assumed_rank_if_unreadable": "Gold"
+  }
+}

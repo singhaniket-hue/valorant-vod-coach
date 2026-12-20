@@ -1,0 +1,18 @@
+{
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=LIogE6VcqhA",
+  "video_id": "LIogE6VcqhA",
+  "title": "🔴 Neend Aa Rahi Hai Fir Bhi Compi 😭 | Solo Queue Mumbai Server | VALORANT LIVE | Leo Playz",
+  "uploader": "Leo playz",
+  "stream_total_duration_sec": 14778.0,
+  "slice_start_sec": 4700.0,
+  "slice_end_sec": 5600.0,
+  "ingested_at": "2026-12-20T00:52:05.884165+00:00",
+  "width": 1280,
+  "height": 720,
+  "fps": 60.0,
+  "codec_name": "h264",
+  "audio_codec": "aac",
+  "duration_sec": 900.017,
+  "size_bytes": 334786965
+}

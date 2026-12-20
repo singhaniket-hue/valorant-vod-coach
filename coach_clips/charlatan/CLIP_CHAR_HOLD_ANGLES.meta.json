@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_CHAR_HOLD_ANGLES",
+  "coach": "CHARLATAN",
+  "title": "How to ACTUALLY Hold Angles in Valorant | Radiant Positioning",
+  "source_url": "https://www.youtube.com/watch?v=dLU0Gin7UZc",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/charlatan/CLIP_CHAR_HOLD_ANGLES.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M01_AUTOPILOT_NO_INTENT",
+    "M05_CROSSHAIR_TIGHT_OR_LOW"
+  ],
+  "drills": [
+    "D09_OFF_ANGLE_ROTATION"
+  ],
+  "tags": [
+    "angle_holding",
+    "off_angles"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

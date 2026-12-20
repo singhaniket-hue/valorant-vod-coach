@@ -1,0 +1,227 @@
+[
+  {
+    "round_number": 1,
+    "score_before": "3-9",
+    "side": "Attack",
+    "outcome": "Round Won (4-9)",
+    "buy_audit": {
+      "player_loadout": "Ghost (500 cr) + 3 Astra Stars (2 bought, 300 cr) | 0 cr left",
+      "verdict": "Optimal",
+      "note": "Clean Attack pistol allocation for Astra on Corrode: Ghost gives 105-dmg 0–30m 1-tap lethality against unarmored defenders while 3 stars provide A-Site smoke + Gravity Well execute pressure."
+    },
+    "round_summary": "Match Round 13 (Attack Pistol). Five-man A-Main hit breaks onto A Site through Phoenix utility; Leo converts a sharp Ghost headshot + Gravity Well on Phoenix for the opening 5v4, then overheats into CT/Heaven arches against Chamber's Ghost before Jett and Fade close out the 4-9 pistol win.",
+    "what_was_good": [
+      "Scaled aggressively through enemy Phoenix's Blaze wall alongside Reyna instead of stalling in A-Main choke (01:00–01:02).",
+      "Dropped Gravity Well under Phoenix on A Site and confirmed a stationary Ghost headshot (105 dmg, pure orange Shooting Error bar, zero blue movement error at 01:02.5)."
+    ],
+    "moments": [
+      {
+        "moment_id": "R01_M01",
+        "timestamp_sec": 51.0,
+        "polarity": "mistake",
+        "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "category": "Movement & Timing",
+        "headline": "Cycling Knife & Stars Single-File in Live A-Main Archway",
+        "what_happened": "At 00:49.5–00:51.7 (3–5 seconds after barriers dropped), while stacked nose-to-back behind Reyna and Jett approaching the un-smoked Corrode A-Main archway, you toggled between your Kuronami Melee knife, Ghost, and star placement directly in the live choke sightline.",
+        "why_it_mattered": "Ghost equip lockout is 0.75s and single-file nose-to-back stacking creates a multi-kill collateral lane if Chamber or Phoenix jiggle-fires the A-Main arch on barrier timing.",
+        "better_choice": "Pre-place your default A-Site stars before 00:46 barrier drop, lock your Ghost in hand by 00:48, and offset 3–4m laterally onto the left or right A-Main wall.",
+        "high_elo_approach": "Radiant Controllers finish initial star placement during the final 3 seconds of Buy Phase so their gun is up 100% of the approach, trailing the entry pack in an offset buddy-chain ready to instant-trade.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_01/r01_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_01/r01_e01_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r01_m01_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_01/r01_e01_keyframe.jpg",
+          "timestamp_sec": 51.0,
+          "actual_point": [
+            0.47,
+            0.56
+          ],
+          "label_actual": "Knife cycling stacked directly behind Reyna/Jett",
+          "expected_point": [
+            0.33,
+            0.5
+          ],
+          "label_expected": "Lateral offset + Ghost locked at 188cm arch head level",
+          "boxes": [
+            {
+              "rect": [
+                0.4,
+                0.44,
+                0.56,
+                0.68
+              ],
+              "color": "red",
+              "label": "Collat stack in live choke"
+            }
+          ],
+          "caption": "Finish star prep before barrier drop and hold Ghost at head height from a lateral trade offset—never cycle melee in a live A-Main stack."
+        },
+        "coach_clip_id": "CLIP_KONPEKI_LOW_ELO"
+      },
+      {
+        "moment_id": "R01_M02",
+        "timestamp_sec": 62.0,
+        "polarity": "good_play",
+        "category": "Aim & Teamplay",
+        "headline": "Decisive Scaling Through Blaze Wall + Stationary Ghost 1-Tap on Phoenix",
+        "what_happened": "At 01:00–01:02.5, when Phoenix threw Blaze + Curveball across A-Main exit, you pushed through with Reyna, dropped Gravity Well (C) onto Phoenix's feet on site, waited out the flash fade, planted your feet, and landed a clean 105-dmg Ghost headshot.",
+        "why_it_mattered": "Refusing to stall behind Phoenix's fire wall prevented defenders from pinching A-Main and secured the critical 5v4 pistol entry pick with zero blue movement error.",
+        "better_choice": "Immediately after securing the 5v4 Phoenix kill with Spike on site, tuck behind A-Site pillar cover rather than chasing deeper into CT/Heaven where Chamber's Ghost traded you at 01:10.",
+        "high_elo_approach": "Convert the aggressive entry trade to crack the site, then immediately flip the switch to numbers-up discipline (5v4 = group for plant + crossfire, deny Chamber isolated 1v1 Ghost duels).",
+        "player_clip_path": "work/leoplayz_test/rounds/round_01/r01_e02_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_01/r01_e02_slowmo.mp4",
+        "coach_clip_id": "CLIP_DOPAI_208ACS"
+      }
+    ]
+  },
+  {
+    "round_number": 2,
+    "score_before": "4-9",
+    "side": "Attack",
+    "outcome": "Round Won (5-9)",
+    "buy_audit": {
+      "player_loadout": "Bulldog (2,050 cr) + Regen Shield (650 cr) + Full 4 Stars | 50 cr left",
+      "verdict": "Optimal",
+      "note": "Textbook 2026 Patch 13.11 Round 2 anti-eco buy: Regen Shield (125 instant / 175 total round EHP) absorbs pistol chip at 100% without health decay and carries free into Round 3 Bonus alongside the Bulldog."
+    },
+    "round_summary": "Match Round 14 (Round 2 Anti-Eco). Fast 5-man B-Main execute layered with Viper wall and twin deep Astra Nebulas overwhelms the eco defense; Leo picks up a 4-kill Bulldog round while surviving with full Regen Shield for Round 3 Bonus.",
+    "what_was_good": [
+      "Placed two clean, flush Astra Nebulas cutting B Rafters/Heaven and B CT before scaling onto B Site with Bulldog ready (02:18).",
+      "Closed out a 4-kill anti-eco round (4x 115+ dmg kills on Chamber, Omen, Vyse, and Fade) while preserving Bulldog + 25 Regen Shield into Round 3 Bonus."
+    ],
+    "moments": [
+      {
+        "moment_id": "R02_M01",
+        "timestamp_sec": 138.0,
+        "polarity": "good_play",
+        "category": "Utility & Scaling",
+        "headline": "Flush Twin B-Site Astra Smokes & Rifle-Ready Entry Scaling",
+        "what_happened": "At 02:16–02:18.7, your pre-placed B-Heaven and B-CT Nebulas bloomed flush with the back-site choke right as Viper's wall went up, and you cleared past the B-Main brick pillar with Bulldog shouldered at head height.",
+        "why_it_mattered": "Flush back-site smokes gave eco defenders zero pocket to pop out with Classics/Sheriffs and let your team plant B uncontested.",
+        "better_choice": "Keep the exact same pre-placed smoke timing on full-buy executes so you never have to enter Astral Form mid-choke.",
+        "high_elo_approach": "High-elo Astra players synchronize dual site smokes with Initiator/Viper wall activation so all 5 attackers flood site with guns up simultaneously.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_02/r02_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_02/r02_e01_slowmo.mp4",
+        "coach_clip_id": "CLIP_WHJ_DEFAULT"
+      },
+      {
+        "moment_id": "R02_M02",
+        "timestamp_sec": 153.0,
+        "polarity": "mistake",
+        "mistake_id": "M05_CROSSHAIR_TIGHT_OR_LOW",
+        "category": "Aim & Crosshair",
+        "headline": "0.48° Moving Bulldog Shots During Plant + ADS Resting Inside Solid Brick Wall",
+        "what_happened": "At 02:31.0 (while ALLY PLANTING was channeling on B), you fired moving Bulldog shots producing a 0.48 deg blue Shooting Error bar and immediately reloaded in the open; then at 02:32.7–02:33.7 you held 1.25x ADS with your reticle resting 40cm inside the solid tan brick wall instead of outside the B-CT corner edge.",
+        "why_it_mattered": "Reloading exposed during a teammate's 4.0s plant leaves the planter unprotected against a fast eco flood, and resting an ADS reticle inside solid masonry adds an extra micro-flick delay if a defender swings.",
+        "better_choice": "Hold hipfire or 1.25x burst strictly 1 player-width outside the B-CT corner seam at 188cm head height until the 4.0s Spike plant finishes, and reload only behind the B pillar.",
+        "high_elo_approach": "Cover the planter first with stationary pre-aim 1–1.5 widths off the choke edge; only tap reload behind hard cover with >=18 bullets or zero live angles.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_02/r02_e02_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_02/r02_e02_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r02_m02_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_02/r02_e02_keyframe.jpg",
+          "timestamp_sec": 153.0,
+          "actual_point": [
+            0.5,
+            0.5
+          ],
+          "label_actual": "1.25x ADS reticle buried inside solid brick wall",
+          "expected_point": [
+            0.43,
+            0.48
+          ],
+          "label_expected": "Hold 1 player-width off corner edge at 188cm head level",
+          "boxes": [
+            {
+              "rect": [
+                0.91,
+                0.19,
+                0.99,
+                0.27
+              ],
+              "color": "amber",
+              "label": "0.48 deg blue move-error spike"
+            }
+          ],
+          "caption": "Anchor ADS burst pre-aim 1 player-width outside the corner seam rather than inside solid wall geometry while covering the planter."
+        },
+        "coach_clip_id": "CLIP_CHAR_CROSSHAIR"
+      }
+    ]
+  },
+  {
+    "round_number": 3,
+    "score_before": "5-9",
+    "side": "Attack",
+    "outcome": "Round Lost (5-10)",
+    "buy_audit": {
+      "player_loadout": "Carried Bulldog + 25 Regen Shield + Full 4 Stars | 3,700 cr banked",
+      "verdict": "Optimal",
+      "note": "Disciplined Round 3 Bonus retention: banking 3,700 cr guarantees a 6,000 cr Round 4 ceiling while forcing defenders to fight a 3-round-burst rifle. (Note: teammate Jett broke team sync by upgrading to a Vandal down to 150 cr.)"
+    },
+    "round_summary": "Match Round 15 (Round 3 Bonus). Defenders drop smoke + molly at A-Main arch, stalling all 5 attackers for 18 seconds while Leo enters Astral Form twice inside the choke; despite losing the round 5-10, Leo shreds two full-buy defender rifles (Omen & Phoenix) in the 2v4 aftermath.",
+    "what_was_good": [
+      "Extracted elite Round 3 Bonus economic damage in the closing 2v4 (03:54–04:00), eliminating both Omen (150 dmg) and Phoenix (150 dmg) with the carried Bulldog to destroy ~7,800 cr of defender equipment."
+    ],
+    "moments": [
+      {
+        "moment_id": "R03_M01",
+        "timestamp_sec": 218.0,
+        "polarity": "mistake",
+        "mistake_id": "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+        "category": "Macro & Utility",
+        "headline": "5-Man 18-Second A-Main Smoke Stall + Self-Smoking Choke",
+        "what_happened": "At 03:36–03:38.7, when enemy Omen smoked and mollied A-Main arch, you entered Astral Form standing right in front of the smoke and placed your own Nebula inside the same choke, keeping all 5 attackers bottled in A-Main from 1:35 down to 1:17.",
+        "why_it_mattered": "Stalling 5 players in a narrow choke for 18 seconds lets defenders complete rotations from B and sandwich A-Main with utility.",
+        "better_choice": "Never double-smoke your own entry choke; either coordinate Fade Prowler + Reyna Leer to burst through after the molly fades, or pivot immediately toward Mid/B while defenders over-rotate to A.",
+        "high_elo_approach": "On Bonus rounds against full defender rifles, avoid slow static 5-man choke stalls—either hit fast off barrier drop before utility layers settle, or spread a Mid default to punish aggressive defender pushes.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_03/r03_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_03/r03_e01_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r03_m01_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_03/r03_e01_keyframe.jpg",
+          "timestamp_sec": 218.0,
+          "actual_point": [
+            0.51,
+            0.5
+          ],
+          "label_actual": "Standing in choke staring at stacked A-Main smokes",
+          "expected_point": [
+            0.22,
+            0.54
+          ],
+          "label_expected": "Tuck left cover for Astral OR call instant Mid pivot",
+          "boxes": [
+            {
+              "rect": [
+                0.01,
+                0.035,
+                0.2,
+                0.345
+              ],
+              "color": "red",
+              "label": "5 attackers stalled in A-Main 18s"
+            }
+          ],
+          "caption": "Do not layer your own Nebula onto a defensive choke smoke or sit 5-stacked in A-Main for 18s while defenders rotate."
+        },
+        "coach_clip_id": "CLIP_WHJ_DEFAULT"
+      },
+      {
+        "moment_id": "R03_M02",
+        "timestamp_sec": 233.0,
+        "polarity": "mistake",
+        "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "category": "Timing & Teamplay",
+        "headline": "Re-Entering Astral Form Mid-Trade While Teammates Brawl at Choke",
+        "what_happened": "At 03:51.2–03:52.7, right as Chamber killed Reyna and Jett traded Chamber in A-Main (4v4), you dropped back into Astral Form for 1.5s; during your exit equip animation, Vyse killed Fade (03:53.0) without your gun available to refrag.",
+        "why_it_mattered": "Entering Astral Form during active killfeed contact removes a rifle from the trade chain for ~2.5 seconds (cast + exit + weapon ready), turning a winnable 4v4 brawl into a 2v4.",
+        "better_choice": "Keep your Bulldog up once first contact breaks out in A-Main and trigger existing stars via F/E/Q/C directly from first-person POV instead of opening full Astral Form.",
+        "high_elo_approach": "Pre-stage stars before contact so mid-fight utility (Nebula/Gravity Well/Nova Pulse) is activated instantaneously via world-view keybinds with minimal downtime.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_03/r03_e02_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_03/r03_e02_slowmo.mp4",
+        "coach_clip_id": "CLIP_OD26_GAMESENSE"
+      }
+    ]
+  }
+]

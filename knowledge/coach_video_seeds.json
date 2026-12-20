@@ -1,0 +1,840 @@
+{
+  "description": "Verified YouTube video & channel seeds across the 8 coaches for surgical local MP4 clip harvesting (20-90s segments).",
+  "harvest_targets": {
+    "min_verified_clips_for_overnight_pass": 12,
+    "ideal_clip_duration_sec": [
+      20,
+      85
+    ],
+    "max_video_height": 720,
+    "output_codec": "H.264/AAC MP4 (+faststart)"
+  },
+  "coaches": [
+    {
+      "name": "Woohoojin",
+      "handle": "@Woohoojin"
+    },
+    {
+      "name": "zasko III",
+      "handle": "@zaskoIII"
+    },
+    {
+      "name": "CHARLATAN",
+      "handle": "@Charla7an",
+      "vod_channel": "@Charla7anLive"
+    },
+    {
+      "name": "w0rthyTV",
+      "handle": "@w0rthytv"
+    },
+    {
+      "name": "Dopai",
+      "handle": "@Dopai"
+    },
+    {
+      "name": "Slayerkey",
+      "handle": "@Slayerkey"
+    },
+    {
+      "name": "OD26",
+      "handle": "@OD26"
+    },
+    {
+      "name": "Konpeki",
+      "handle": "@Konpeki_"
+    }
+  ],
+  "seed_videos": [
+    {
+      "seed_id": "WHJ_MOVE_1",
+      "coach": "Woohoojin",
+      "title": "Stop moving like a noob | Movement Mastery pt. 1",
+      "url": "https://www.youtube.com/watch?v=nm_n2lvHbsM",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK",
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D01_DEADZONE_BENCHMARKS"
+      ],
+      "tags": [
+        "deadzone",
+        "movement_mastery",
+        "shooting_error_graph"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "deadzone",
+        "blue",
+        "movement error",
+        "burst",
+        "strafe"
+      ]
+    },
+    {
+      "seed_id": "WHJ_OVERAIM",
+      "coach": "Woohoojin",
+      "title": "Everything you need to master my overaim drill",
+      "url": "https://www.youtube.com/watch?v=q6qv17jgLY4",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M04_INSTA_CROUCH_BEFORE_TAG"
+      ],
+      "drills": [
+        "D03_OVERAIM_DRILL"
+      ],
+      "tags": [
+        "overaim",
+        "gunfight_hygiene"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "overaim",
+        "range",
+        "bot",
+        "strafe",
+        "stop"
+      ]
+    },
+    {
+      "seed_id": "WHJ_HYGIENE_24",
+      "coach": "Woohoojin",
+      "title": "Your Gunfight Hygiene Is The Real Problem [2024 Version]",
+      "url": "https://www.youtube.com/watch?v=NGP2wA2vcN0",
+      "mistakes": [
+        "M04_INSTA_CROUCH_BEFORE_TAG",
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D05_UNBIND_CROUCH_2SS_DM"
+      ],
+      "tags": [
+        "gunfight_hygiene",
+        "crouch_spray"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "crouch",
+        "spray",
+        "burst",
+        "range",
+        "tag"
+      ]
+    },
+    {
+      "seed_id": "WHJ_GOLD_ROUTINE",
+      "coach": "Woohoojin",
+      "title": "I guarantee this routine will get you to gold",
+      "url": "https://www.youtube.com/watch?v=JxP2y_q51IE",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M04_INSTA_CROUCH_BEFORE_TAG"
+      ],
+      "drills": [
+        "D01_DEADZONE_BENCHMARKS",
+        "D03_OVERAIM_DRILL"
+      ],
+      "tags": [
+        "deadzone",
+        "overaim",
+        "routine"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "gold",
+        "routine",
+        "overaim",
+        "deadzone"
+      ]
+    },
+    {
+      "seed_id": "WHJ_DEFAULT",
+      "coach": "Woohoojin",
+      "title": "What if a low rated team mastered a pro default?",
+      "url": "https://www.youtube.com/watch?v=dcUdmJpRac8",
+      "mistakes": [
+        "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+        "M09_NUMBERS_DISCIPLINE_VIOLATION"
+      ],
+      "drills": [
+        "D10_TRADE_SCALING_VOD_CHECK"
+      ],
+      "tags": [
+        "default",
+        "macro",
+        "scaling"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "default",
+        "map control",
+        "utility",
+        "mid"
+      ]
+    },
+    {
+      "seed_id": "ZASKO_300MS",
+      "coach": "zasko III",
+      "title": "End Your Gunfights In 300ms | Mechanical Coaching",
+      "url": "https://www.youtube.com/watch?v=7Dr_HfOzNQc",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D04_TARGET_CONFIRM_DM"
+      ],
+      "tags": [
+        "target_confirmation",
+        "300ms"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "confirm",
+        "micro",
+        "300",
+        "rush",
+        "stop"
+      ]
+    },
+    {
+      "seed_id": "ZASKO_WHIFF",
+      "coach": "zasko III",
+      "title": "3 Reasons You Keep Whiffing in Valorant",
+      "url": "https://www.youtube.com/watch?v=28yvjExaR80",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "drills": [
+        "D04_TARGET_CONFIRM_DM"
+      ],
+      "tags": [
+        "whiffing",
+        "target_confirmation"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "whiff",
+        "confirm",
+        "rush",
+        "panic"
+      ]
+    },
+    {
+      "seed_id": "ZASKO_ANGLE_HOLD",
+      "coach": "zasko III",
+      "title": "How to ACTUALLY angle hold properly (In-depth Breakdown)",
+      "url": "https://www.youtube.com/watch?v=eHFbWEQrbfY",
+      "mistakes": [
+        "M05_CROSSHAIR_TIGHT_OR_LOW",
+        "M01_AUTOPILOT_NO_INTENT"
+      ],
+      "drills": [
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+      ],
+      "tags": [
+        "angle_holding",
+        "crosshair_placement"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "hold",
+        "angle",
+        "off angle",
+        "wide",
+        "click"
+      ]
+    },
+    {
+      "seed_id": "ZASKO_TRACE",
+      "coach": "zasko III",
+      "title": "How (And When) To ACTUALLY Trace Angles",
+      "url": "https://www.youtube.com/watch?v=w_ao9DAeZyc",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM"
+      ],
+      "tags": [
+        "slicing_the_pie",
+        "angle_tracing",
+        "peeking"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "trace",
+        "slice",
+        "corner",
+        "pre-aim"
+      ]
+    },
+    {
+      "seed_id": "ZASKO_MOVE",
+      "coach": "zasko III",
+      "title": "How To ACTUALLY Move In Valorant",
+      "url": "https://www.youtube.com/watch?v=OZ3oSiHA8ts",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK",
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM"
+      ],
+      "tags": [
+        "movement",
+        "peeking"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "move",
+        "stutter",
+        "stop",
+        "strafe"
+      ]
+    },
+    {
+      "seed_id": "CHAR_MOVEMENT",
+      "coach": "CHARLATAN",
+      "title": "How to Get INSANE MOVEMENT in Valorant",
+      "url": "https://www.youtube.com/watch?v=-xDly_9FAzs",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM"
+      ],
+      "tags": [
+        "movement",
+        "peeking"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "A and D",
+        "peek",
+        "wide",
+        "tight",
+        "movement"
+      ]
+    },
+    {
+      "seed_id": "CHAR_CROSSHAIR",
+      "coach": "CHARLATAN",
+      "title": "How to Get PERFECT Crosshair Placement in Valorant",
+      "url": "https://www.youtube.com/watch?v=AcwskuUQiMY",
+      "mistakes": [
+        "M05_CROSSHAIR_TIGHT_OR_LOW",
+        "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP"
+      ],
+      "drills": [
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+      ],
+      "tags": [
+        "crosshair_placement"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "head",
+        "level",
+        "crosshair",
+        "wall",
+        "box"
+      ]
+    },
+    {
+      "seed_id": "CHAR_HOLD_ANGLES",
+      "coach": "CHARLATAN",
+      "title": "How to ACTUALLY Hold Angles in Valorant | Radiant Positioning",
+      "url": "https://www.youtube.com/watch?v=dLU0Gin7UZc",
+      "mistakes": [
+        "M01_AUTOPILOT_NO_INTENT",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "drills": [
+        "D09_OFF_ANGLE_ROTATION"
+      ],
+      "tags": [
+        "angle_holding",
+        "off_angles"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "angle",
+        "advantage",
+        "wall",
+        "positioning"
+      ]
+    },
+    {
+      "seed_id": "CHAR_THINK_RADIANT",
+      "coach": "CHARLATAN",
+      "title": "How to Think Like a Radiant | Valorant Visual Guide",
+      "url": "https://www.youtube.com/watch?v=W7IhSxkFSIs",
+      "mistakes": [
+        "M09_NUMBERS_DISCIPLINE_VIOLATION",
+        "M01_AUTOPILOT_NO_INTENT"
+      ],
+      "drills": [
+        "D12_MINIMAP_NUMBERS_CHECK"
+      ],
+      "tags": [
+        "macro",
+        "gamesense"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "decision",
+        "radiant",
+        "rotate",
+        "numbers"
+      ]
+    },
+    {
+      "seed_id": "CHAR_WARDEN",
+      "coach": "CHARLATAN",
+      "title": "The New Gun Warden Has a BIG Problem...",
+      "url": "https://www.youtube.com/watch?v=5_shk-Frm0E",
+      "mistakes": [
+        "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+      ],
+      "drills": [
+        "D13_BUY_PHASE_CHECKLIST"
+      ],
+      "tags": [
+        "warden",
+        "weapons",
+        "economy"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "warden",
+        "scope",
+        "vandal",
+        "phantom"
+      ]
+    },
+    {
+      "seed_id": "WORTHY_OFF_ANGLES",
+      "coach": "w0rthyTV",
+      "title": "You've Been Playing Off Angles WRONG",
+      "url": "https://www.youtube.com/watch?v=6Bk1FWcdRJo",
+      "mistakes": [
+        "M01_AUTOPILOT_NO_INTENT"
+      ],
+      "drills": [
+        "D09_OFF_ANGLE_ROTATION"
+      ],
+      "tags": [
+        "off_angles",
+        "angle_holding"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "off angle",
+        "escape",
+        "cover",
+        "predictable"
+      ]
+    },
+    {
+      "seed_id": "WORTHY_COMMS",
+      "coach": "w0rthyTV",
+      "title": "The 3 Types Of Comms That Separate Radiant From Silver",
+      "url": "https://www.youtube.com/watch?v=8gn4FLTEQYo",
+      "mistakes": [
+        "M01_AUTOPILOT_NO_INTENT",
+        "M10_POOR_TRADE_SPACING_OR_STAGGER"
+      ],
+      "drills": [
+        "D08_PRE_ROUND_INTENT_LOOP"
+      ],
+      "tags": [
+        "comms",
+        "autopilot"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "comms",
+        "plan",
+        "call",
+        "info"
+      ]
+    },
+    {
+      "seed_id": "WORTHY_VOD_SYS",
+      "coach": "w0rthyTV",
+      "title": "From Hardstuck To Radiant - My VOD Review System",
+      "url": "https://www.youtube.com/watch?v=UqZR8rkeTkQ",
+      "mistakes": [
+        "M01_AUTOPILOT_NO_INTENT"
+      ],
+      "drills": [
+        "D08_PRE_ROUND_INTENT_LOOP"
+      ],
+      "tags": [
+        "vod_review_system",
+        "autopilot"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "vod",
+        "mistake",
+        "death",
+        "review"
+      ]
+    },
+    {
+      "seed_id": "DOPAI_208ACS",
+      "coach": "Dopai",
+      "title": "This Radiant has 208ACS but he's rank 18",
+      "url": "https://www.youtube.com/watch?v=yVV89rVas3E",
+      "mistakes": [
+        "M09_NUMBERS_DISCIPLINE_VIOLATION",
+        "M10_POOR_TRADE_SPACING_OR_STAGGER"
+      ],
+      "drills": [
+        "D10_TRADE_SCALING_VOD_CHECK",
+        "D12_MINIMAP_NUMBERS_CHECK"
+      ],
+      "tags": [
+        "macro",
+        "trade_spacing",
+        "numbers"
+      ],
+      "clip_type": "pro_example",
+      "keywords": [
+        "trade",
+        "macro",
+        "spacing",
+        "win",
+        "fundamental"
+      ]
+    },
+    {
+      "seed_id": "DOPAI_BURST_DEAD",
+      "coach": "Dopai",
+      "title": "ion2x Proves that Burst Strafing is Dead",
+      "url": "https://www.youtube.com/watch?v=ajpBlCMbUSk",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D04_TARGET_CONFIRM_DM"
+      ],
+      "tags": [
+        "gunfight_hygiene",
+        "300ms"
+      ],
+      "clip_type": "pro_example",
+      "keywords": [
+        "burst",
+        "strafe",
+        "stop",
+        "commit"
+      ]
+    },
+    {
+      "seed_id": "DOPAI_FLASH_SHORT",
+      "coach": "Dopai",
+      "title": "Start Flashing Like this on Phoenix",
+      "url": "https://www.youtube.com/shorts/Fe6N90tTgQ8",
+      "mistakes": [
+        "M08_BLIND_UTIL_DUMP"
+      ],
+      "drills": [
+        "D11_SMOKE_FLUSH_CUSTOM"
+      ],
+      "tags": [
+        "flashing",
+        "utility"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "flash",
+        "pop",
+        "high",
+        "angle"
+      ]
+    },
+    {
+      "seed_id": "SLAYER_2SS",
+      "coach": "Slayerkey",
+      "title": "The fighting style I teach every student",
+      "url": "https://www.youtube.com/shorts/-DcRjrkWOWI",
+      "mistakes": [
+        "M04_INSTA_CROUCH_BEFORE_TAG"
+      ],
+      "drills": [
+        "D05_UNBIND_CROUCH_2SS_DM"
+      ],
+      "tags": [
+        "2ss",
+        "gunfight_hygiene"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "burst",
+        "strafe",
+        "two",
+        "shoot"
+      ]
+    },
+    {
+      "seed_id": "SLAYER_SHOOT_SLOWER",
+      "coach": "Slayerkey",
+      "title": "Shoot slower, kill faster than an Immortal (NO BS)",
+      "url": "https://www.youtube.com/watch?v=ho2uPd3gf90",
+      "mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "drills": [
+        "D04_TARGET_CONFIRM_DM",
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+      ],
+      "tags": [
+        "target_confirmation",
+        "crosshair_placement"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "slow",
+        "head",
+        "confirm",
+        "aim"
+      ]
+    },
+    {
+      "seed_id": "OD26_GAMESENSE",
+      "coach": "OD26",
+      "title": "Game Sense Isn't YOUR Issue",
+      "url": "https://www.youtube.com/watch?v=57A2RnYPaTg",
+      "mistakes": [
+        "M01_AUTOPILOT_NO_INTENT",
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "drills": [
+        "D08_PRE_ROUND_INTENT_LOOP"
+      ],
+      "tags": [
+        "autopilot",
+        "gamesense",
+        "swing"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "fight",
+        "swing",
+        "mechanics",
+        "autopilot"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_LOW_ELO",
+      "coach": "Konpeki",
+      "title": "13 Most Common Low Elo Mistakes in Valorant",
+      "url": "https://www.youtube.com/watch?v=1ipFDyilXOc",
+      "mistakes": [
+        "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP",
+        "M02_DIAGONAL_OR_WALK_PEEK"
+      ],
+      "drills": [
+        "D08_PRE_ROUND_INTENT_LOOP",
+        "D12_MINIMAP_NUMBERS_CHECK"
+      ],
+      "tags": [
+        "low_elo_mistakes",
+        "minimap",
+        "utility"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "mistake",
+        "knife",
+        "utility",
+        "minimap",
+        "crosshair"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_COUNTERSTRAFE",
+      "coach": "Konpeki",
+      "title": "Is Counter Strafing IMPORTANT in VALORANT?",
+      "url": "https://www.youtube.com/watch?v=vsMH1Nz7ybg",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM"
+      ],
+      "tags": [
+        "peeking",
+        "slicing_the_pie",
+        "movement"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "counter",
+        "strafe",
+        "jiggle",
+        "slice"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_GUN_MECH",
+      "coach": "Konpeki",
+      "title": "ALL Valorant Gun Mechanics in 33 Minutes (No BS)",
+      "url": "https://www.youtube.com/watch?v=1y2R4aTY4l8",
+      "mistakes": [
+        "M04_INSTA_CROUCH_BEFORE_TAG",
+        "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+      ],
+      "drills": [
+        "D05_UNBIND_CROUCH_2SS_DM",
+        "D13_BUY_PHASE_CHECKLIST"
+      ],
+      "tags": [
+        "weapons",
+        "gunfight_hygiene",
+        "crouch_spray"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "recoil",
+        "spray",
+        "ads",
+        "tap",
+        "phantom",
+        "vandal"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_1TIP_GUN",
+      "coach": "Konpeki",
+      "title": "1 Tip for Every Gun in Valorant",
+      "url": "https://www.youtube.com/watch?v=JZTow66UGZE",
+      "mistakes": [
+        "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+      ],
+      "drills": [
+        "D13_BUY_PHASE_CHECKLIST"
+      ],
+      "tags": [
+        "weapons",
+        "economy"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "outlaw",
+        "phantom",
+        "vandal",
+        "sheriff",
+        "guardian"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_ECON",
+      "coach": "Konpeki",
+      "title": "Understanding the Valorant Economy - How to maximize your money",
+      "url": "https://www.youtube.com/watch?v=Oy0ck5J2nMg",
+      "mistakes": [
+        "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+      ],
+      "drills": [
+        "D13_BUY_PHASE_CHECKLIST"
+      ],
+      "tags": [
+        "economy"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "economy",
+        "bonus",
+        "eco",
+        "save",
+        "loss bonus"
+      ]
+    },
+    {
+      "seed_id": "KONPEKI_SILENT_DROP",
+      "coach": "Konpeki",
+      "title": "MASTER Silent Drop in 30 Seconds",
+      "url": "https://www.youtube.com/shorts/StTklQrdDI4",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM"
+      ],
+      "tags": [
+        "movement",
+        "silent_drop"
+      ],
+      "clip_type": "drill_demo",
+      "keywords": [
+        "silent",
+        "drop",
+        "crouch",
+        "jump"
+      ]
+    },
+    {
+      "seed_id": "FLASH_GUIDE_3M",
+      "coach": "General_Seed",
+      "title": "Master Flashing in under 3 minutes | Valorant Flashing Guide",
+      "url": "https://www.youtube.com/watch?v=Suj6rF2QHqg",
+      "mistakes": [
+        "M08_BLIND_UTIL_DUMP"
+      ],
+      "drills": [
+        "D11_SMOKE_FLUSH_CUSTOM"
+      ],
+      "tags": [
+        "flashing",
+        "utility"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "pop flash",
+        "high",
+        "low",
+        "blind"
+      ]
+    },
+    {
+      "seed_id": "PEEK_CLEAR_PT2",
+      "coach": "General_Seed",
+      "title": "How To PEEK & CLEAR Angles! Crosshair Placement Guide Part 2",
+      "url": "https://www.youtube.com/watch?v=McObrCzx4Tc",
+      "mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "drills": [
+        "D02_PURE_AD_PEEK_DM",
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+      ],
+      "tags": [
+        "peeking",
+        "slicing_the_pie",
+        "crosshair_placement"
+      ],
+      "clip_type": "concept_explanation",
+      "keywords": [
+        "slice",
+        "clear",
+        "angle",
+        "peek"
+      ]
+    }
+  ],
+  "fallback_discovery_queries": [
+    "ytsearch3:OD26 playing smokes wrong valorant",
+    "ytsearch3:OD26 minimap valorant coaching",
+    "ytsearch3:OD26 learn how to swing valorant",
+    "ytsearch3:Woohoojin stop losing rounds staring at smokes",
+    "ytsearch3:CHARLATAN bandit guide valorant 2026"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_DOPAI_BURST_DEAD",
+  "coach": "Dopai",
+  "title": "ion2x Proves that Burst Strafing is Dead",
+  "source_url": "https://www.youtube.com/watch?v=ajpBlCMbUSk",
+  "start_sec": 40.0,
+  "end_sec": 94.01,
+  "duration_sec": 54.01,
+  "local_path": "coach_clips/dopai/CLIP_DOPAI_BURST_DEAD.mp4",
+  "clip_type": "pro_example",
+  "mistakes": [
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+  ],
+  "drills": [
+    "D04_TARGET_CONFIRM_DM"
+  ],
+  "tags": [
+    "gunfight_hygiene",
+    "300ms"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

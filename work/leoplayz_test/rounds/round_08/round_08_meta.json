@@ -1,0 +1,42 @@
+{
+  "match_id": "leoplayz_test",
+  "round_number": 8,
+  "score_display": "",
+  "side": "Unknown",
+  "start_sec": 636.0,
+  "end_sec": 768.0,
+  "buy_phase_sec": 656.0,
+  "evidence": {
+    "buy_frame": "work/leoplayz_test/rounds/round_08/buy_phase.jpg",
+    "minimap_strip": "work/leoplayz_test/rounds/round_08/minimap_strip.jpg",
+    "events": [
+      {
+        "event_id": "R08_E01",
+        "timestamp_sec": 698.0,
+        "event_type": "killfeed_contact",
+        "filmstrip_jpg": "work/leoplayz_test/rounds/round_08/r08_e01_filmstrip.jpg",
+        "keyframe_jpg": "work/leoplayz_test/rounds/round_08/r08_e01_keyframe.jpg",
+        "clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e01_clip.mp4",
+        "slowmo_clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e01_slowmo.mp4"
+      },
+      {
+        "event_id": "R08_E02",
+        "timestamp_sec": 730.0,
+        "event_type": "death_or_damage",
+        "filmstrip_jpg": "work/leoplayz_test/rounds/round_08/r08_e02_filmstrip.jpg",
+        "keyframe_jpg": "work/leoplayz_test/rounds/round_08/r08_e02_keyframe.jpg",
+        "clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e02_clip.mp4",
+        "slowmo_clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e02_slowmo.mp4"
+      },
+      {
+        "event_id": "R08_E03",
+        "timestamp_sec": 744.0,
+        "event_type": "death_or_damage",
+        "filmstrip_jpg": "work/leoplayz_test/rounds/round_08/r08_e03_filmstrip.jpg",
+        "keyframe_jpg": "work/leoplayz_test/rounds/round_08/r08_e03_keyframe.jpg",
+        "clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e03_clip.mp4",
+        "slowmo_clip_mp4": "work/leoplayz_test/rounds/round_08/r08_e03_slowmo.mp4"
+      }
+    ]
+  }
+}

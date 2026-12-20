@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_WHJ_HYGIENE_24",
+  "coach": "Woohoojin",
+  "title": "Your Gunfight Hygiene Is The Real Problem [2024 Version]",
+  "source_url": "https://www.youtube.com/watch?v=NGP2wA2vcN0",
+  "start_sec": 0.0,
+  "end_sec": 39.0,
+  "duration_sec": 39.0,
+  "local_path": "coach_clips/woohoojin/CLIP_WHJ_HYGIENE_24.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M04_INSTA_CROUCH_BEFORE_TAG",
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+  ],
+  "drills": [
+    "D05_UNBIND_CROUCH_2SS_DM"
+  ],
+  "tags": [
+    "gunfight_hygiene",
+    "crouch_spray"
+  ],
+  "transcript_excerpt": "Chapter: gunfight hygiene (updated)",
+  "verified_ffprobe": true
+}

@@ -1,0 +1,50 @@
+{
+  "description": "Resolves the 6 genuine philosophical disagreements across the 8 coaches based on the player's rank so feedback stays consistent and actionable.",
+  "tiers": {
+    "Iron_to_Gold": {
+      "ranks": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold"
+      ],
+      "primary_lens": "Mechanics-First Hygiene (Woohoojin + Slayerkey + Charla7an)",
+      "burst_strafing_policy": "Enforce strict 2SS (2-burst -> strafe -> 2-burst) and Woohoojin gunfight hygiene to kill panic crouch-spraying.",
+      "movement_aiming_policy": "Recommend Woohoojin Overaim Drill if player freezes stationary during duels.",
+      "counter_strafing_policy": "Do NOT prescribe CS tap counter-strafing; teach clean release-to-stop + deadzoning.",
+      "crouch_peek_policy": "Discourage crouch peeking (low-elo chest aimers get free headshots when you duck).",
+      "angle_holding_policy": "Prioritize far-wall angle advantage + wide crosshair placement (1-1.5 player widths) over complex pixel holds.",
+      "utility_policy": "Keep utility simple: spend rechargeable signatures for info/smokes, avoid dying with util out, gate finite util behind known enemies.",
+      "max_focus_areas": 2
+    },
+    "Platinum_to_Diamond": {
+      "ranks": [
+        "Platinum",
+        "Diamond"
+      ],
+      "primary_lens": "Fight Selection, Teamplay Scaling & Anti-Autopilot (Slayerkey + OD26 + w0rthyTV + Charla7an)",
+      "burst_strafing_policy": "Use 2SS as default mid-long range loop, transitioning into crouch-spray inside 15m strictly upon confirmed tag.",
+      "movement_aiming_policy": "Transition from overaim drills toward zasko III shortest-path micro-flick + target confirmation.",
+      "counter_strafing_policy": "Release-to-stop default; Konpeki targeted counter-strafes only for jiggles, slicing the pie, and scoped snipers.",
+      "crouch_peek_policy": "Situational only; flag reflexive shot-1 crouching.",
+      "angle_holding_policy": "Coach escape-capable off-angles (w0rthyTV) and jiggle-holding common angles; eliminate static common holds.",
+      "utility_policy": "Coach flush smokes, pop-flash timing, trade-synced util layering, and post-plant open vs safe plant decisions.",
+      "max_focus_areas": 3
+    },
+    "Ascendant_to_Radiant": {
+      "ranks": [
+        "Ascendant",
+        "Immortal",
+        "Radiant"
+      ],
+      "primary_lens": "300ms Duel Speed, Tempo Macro & Adaptive Counterplay (zasko III + Dopai + OD26)",
+      "burst_strafing_policy": "Apply Dopai nuance: do not delay lethal shot-1 confirmation with robotic burst-strafe loops; use strafing as miss-recovery and leverage Patch 11.08 protected bullets (6 Vandal / 8 Phantom).",
+      "movement_aiming_policy": "Strict zasko III 300ms target confirmation + zero-drift passive off-angle click-timing.",
+      "counter_strafing_policy": "Crisp opposite-key stops for tight jiggles, slicing, and Operator 15% deadzone discipline.",
+      "crouch_peek_policy": "Viable sparingly to duck disciplined head-level holders; Poppin Swings viable against tight holders.",
+      "angle_holding_policy": "Passive peripheral click-timing on rotating off-angles (zasko III) + conditioning fakes across rounds.",
+      "utility_policy": "Proactive pro default utility cycling (50s signatures) + enemy loss-bonus reset ult investments + dynamic 2026 Outlaw/Regen/Warden counter-buys.",
+      "max_focus_areas": 3
+    }
+  }
+}

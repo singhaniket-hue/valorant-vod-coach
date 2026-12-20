@@ -1,0 +1,353 @@
+{
+  "meta_version": "Valorant Season 2026 Act 6 (Patch 13.11)",
+  "failure_modes": [
+    {
+      "id": "M01_AUTOPILOT_NO_INTENT",
+      "name": "Autopilot Positioning & Zero Pre-Round Intent",
+      "category": "Macro & Positioning",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant",
+        "Immortal"
+      ],
+      "observable_cues": [
+        "Repeats the exact same defensive hold 2+ rounds in a row after getting read or killed there",
+        "Stands in open space with no escape path or clear plan when barrier drops",
+        "Zero pre-round comms or hesitant shuffling between lanes after round start"
+      ],
+      "high_elo_alternative": "Declare a concrete 1-sentence pre-round plan (hold/bait/default/exec), rotate off-angles every round, and always know your exact 1-step exit cover before taking contact.",
+      "primary_coaches": [
+        "OD26",
+        "w0rthyTV"
+      ],
+      "recommended_drills": [
+        "D08_PRE_ROUND_INTENT_LOOP",
+        "D09_OFF_ANGLE_ROTATION"
+      ]
+    },
+    {
+      "id": "M02_DIAGONAL_OR_WALK_PEEK",
+      "name": "Diagonal Peeking (W+A/W+D) & Shift-Walking at Angle Disadvantage",
+      "category": "Movement",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "observable_cues": [
+        "Camera moves forward+sideways into a contested corner instead of pure perpendicular A/D strafe",
+        "Player hugs close wall while slowly shift-walking around a corner (angle disadvantage)",
+        "Dies immediately as shoulder exposes before camera clears cover"
+      ],
+      "high_elo_alternative": "Step back from the dividing corner for far-wall angle advantage, take 2 perpendicular steps behind cover, and swing purely with A or D at full 5.40 m/s rifle speed (never W+A/D).",
+      "primary_coaches": [
+        "Woohoojin",
+        "CHARLATAN",
+        "Konpeki",
+        "zasko III"
+      ],
+      "recommended_drills": [
+        "D02_PURE_AD_PEEK_DM",
+        "D01_DEADZONE_BENCHMARKS"
+      ]
+    },
+    {
+      "id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+      "name": "Rushing Shot 1 Without Target Confirmation / Shooting While Moving",
+      "category": "Aim & Movement",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant"
+      ],
+      "observable_cues": [
+        "Blue movement-error bars visible on Shooting Error Graph when firing",
+        "Bullet 1 fires clearly off the enemy head while crosshair is still moving, followed by panic spray",
+        "Fires 1-3 frames before velocity drops below 27.5% deadzone threshold (15% scoped Op)"
+      ],
+      "high_elo_alternative": "Apply M.A.S.S. (Move-Aim-Stop-Shoot): visually confirm crosshair overlap on head after stopping cleanly under 27.5% velocity before clicking bullet 1.",
+      "primary_coaches": [
+        "zasko III",
+        "w0rthyTV",
+        "Woohoojin"
+      ],
+      "recommended_drills": [
+        "D01_DEADZONE_BENCHMARKS",
+        "D03_OVERAIM_DRILL",
+        "D04_TARGET_CONFIRM_DM"
+      ]
+    },
+    {
+      "id": "M04_INSTA_CROUCH_BEFORE_TAG",
+      "name": "Reflexive Insta-Crouching Before Confirming a Hit",
+      "category": "Gunfight Hygiene",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "observable_cues": [
+        "Camera drops immediately into crouch on bullet 1 at 15m-35m range even when shot 1 misses",
+        "Commits to stationary crouch-spray against multiple enemies or past 20m",
+        "Ducks head straight into low-elo chest-level spray"
+      ],
+      "high_elo_alternative": "Keep opening 2-bullet burst standing (2SS: 2-burst -> strafe -> 2-burst). Only drop into crouch-spray inside ~15m AFTER confirming shot 1/2 tagged an isolated enemy (triggering 72.5% tagging slow).",
+      "primary_coaches": [
+        "Woohoojin",
+        "Slayerkey",
+        "Konpeki"
+      ],
+      "recommended_drills": [
+        "D05_UNBIND_CROUCH_2SS_DM",
+        "D03_OVERAIM_DRILL"
+      ]
+    },
+    {
+      "id": "M05_CROSSHAIR_TIGHT_OR_LOW",
+      "name": "Crosshair Placed Too Tight to Walls or at Neck/Chest Level",
+      "category": "Crosshair Placement",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant"
+      ],
+      "observable_cues": [
+        "Crosshair sits 1 pixel off corner edge when holding against loud/running enemies",
+        "Enemy wide-swings completely past reticle before first shot fires (~247ms reaction gap)",
+        "Crosshair rests at collarbone/chest height (below 188cm head landmarks) causing 120-in-3 body deaths"
+      ],
+      "high_elo_alternative": "Anchor reticle strictly to 188cm head-height landmarks (above neck) and hold 1 to 1.5 player-widths wide off corners when expecting running swings; tighten only for silent lurks.",
+      "primary_coaches": [
+        "Slayerkey",
+        "CHARLATAN",
+        "zasko III"
+      ],
+      "recommended_drills": [
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM",
+        "D04_TARGET_CONFIRM_DM"
+      ]
+    },
+    {
+      "id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+      "name": "Dying With Utility or Knife Equipped in Live Sightlines",
+      "category": "Timing & Discipline",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant",
+        "Immortal"
+      ],
+      "observable_cues": [
+        "Death frame or contact frame shows melee or ability icon active in hands",
+        "Pulls out utility/knife before clearing angle or within 1.0-1.5s equip window of live enemy sightline",
+        "Compulsive quick-switching during mid-round rotates"
+      ],
+      "high_elo_alternative": "Re-equip primary rifle at least 1.0-1.5s before entering any uncleared lane (1.5s for Operator). Throw utility strictly from full cover with zero exposed sightlines.",
+      "primary_coaches": [
+        "CHARLATAN",
+        "OD26",
+        "Konpeki"
+      ],
+      "recommended_drills": [
+        "D08_PRE_ROUND_INTENT_LOOP"
+      ]
+    },
+    {
+      "id": "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+      "name": "Staring at Defensive Smokes & Chokepoint Baiting",
+      "category": "Teamplay & Scaling",
+      "elo_scope": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant"
+      ],
+      "observable_cues": [
+        "Minimap shows 3-5 attackers stalled motionless in Main watching one smoke for >5 seconds while defenders rotate",
+        "Entry Duelist dashes/enters site while trailing teammates stay behind the chokepoint",
+        "Dry-walking center-smoke with zero flash/recon or standing still spraying unsilenced Vandal tracers through smoke"
+      ],
+      "high_elo_alternative": "Never stare at smokes: either pop-flash through and scale immediately behind your entry Duelist, time the smoke fade together, or rotate immediately to punish empty lanes. On defense, place flush smokes—never protruding bulge smokes.",
+      "primary_coaches": [
+        "Woohoojin",
+        "OD26",
+        "Dopai"
+      ],
+      "recommended_drills": [
+        "D10_TRADE_SCALING_VOD_CHECK",
+        "D11_SMOKE_FLUSH_CUSTOM"
+      ]
+    },
+    {
+      "id": "M08_BLIND_UTIL_DUMP",
+      "name": "Blind Utility Dumping With Zero Info or Follow-Up",
+      "category": "Utility Usage",
+      "elo_scope": [
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "observable_cues": [
+        "Throws finite basic abilities (mollies, flashes, shock darts, pulls) early with zero enemy intel and nobody staged to swing",
+        "Enters post-plant or retake with 0 utility after zero-impact casts",
+        "Flashes teammates or throws telegraphed flashes from 15m back so half-blinds expire before arrival"
+      ],
+      "high_elo_alternative": "Use rechargeable 50s signatures proactively for neutral control/defaults, but gate finite basic abilities behind confirmed enemy info or immediate teammate swing timing.",
+      "primary_coaches": [
+        "Slayerkey",
+        "OD26"
+      ],
+      "recommended_drills": [
+        "D08_PRE_ROUND_INTENT_LOOP",
+        "D11_SMOKE_FLUSH_CUSTOM"
+      ]
+    },
+    {
+      "id": "M09_NUMBERS_DISCIPLINE_VIOLATION",
+      "name": "Overheating in Man-Advantage & Playing Scared in Man-Disadvantage",
+      "category": "Macro & Win Conditions",
+      "elo_scope": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant",
+        "Immortal"
+      ],
+      "observable_cues": [
+        "Wide-swings solo for greedy frags after securing a 5v4 / 4v2 advantage or with Spike planted",
+        "Chases last defender 1-by-1 instead of holding crossfires/playing time",
+        "Hides passively tucked in a corner during 2v4 / 2v5 waiting to be utility-dumped instead of hunting an isolated 1v1"
+      ],
+      "high_elo_alternative": "Check top alive count after every kill: Man-UP = suppress variance (group up, crossfire, play Spike timer/jiggle taps); Man-DOWN = take proactive calculated risk for an isolated 1v1.",
+      "primary_coaches": [
+        "Dopai",
+        "Slayerkey",
+        "CHARLATAN",
+        "Woohoojin"
+      ],
+      "recommended_drills": [
+        "D12_MINIMAP_NUMBERS_CHECK"
+      ]
+    },
+    {
+      "id": "M10_POOR_TRADE_SPACING_OR_STAGGER",
+      "name": "Poor Trade Spacing & Staggered Solo Retakes",
+      "category": "Teamplay",
+      "elo_scope": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant",
+        "Immortal"
+      ],
+      "observable_cues": [
+        "Minimap shows player 15m behind entry or peeking 1.5-3s after teammate dies (no refrag)",
+        "Stacks directly nose-to-back in one bullet line (collat risk, blocks retreat)",
+        "Dripping into a retake 1v3 while rotators are still running instead of regrouping"
+      ],
+      "high_elo_alternative": "Trail 3-5m behind at a slight lateral offset matching speed ('chain, not a pile') and swing within 0.3-0.5s of teammate contact. On retakes: Regroup -> Info -> Isolate/Smoke -> Swing Together -> Protected Defuse.",
+      "primary_coaches": [
+        "Dopai",
+        "OD26",
+        "w0rthyTV",
+        "Slayerkey"
+      ],
+      "recommended_drills": [
+        "D10_TRADE_SCALING_VOD_CHECK"
+      ]
+    },
+    {
+      "id": "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP",
+      "name": "Unfocused Crosshair While Rotating & Unsafe Minimap Glances",
+      "category": "Awareness & Hygiene",
+      "elo_scope": [
+        "Iron",
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "observable_cues": [
+        "Crosshair droops into floor or blank walls during rotations/repositioning",
+        "Freezes or dies on exact timing while staring at minimap in an exposed lane",
+        "Ignores teammate vision cones dropping or unspotted question marks (dies to obvious flank/lurk)"
+      ],
+      "high_elo_alternative": "Keep crosshair glued to next likely threat corner at head height during every rotation, and glance at the minimap strictly during safe cover windows every 2-3s.",
+      "primary_coaches": [
+        "OD26",
+        "CHARLATAN",
+        "Konpeki"
+      ],
+      "recommended_drills": [
+        "D12_MINIMAP_NUMBERS_CHECK",
+        "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+      ]
+    },
+    {
+      "id": "M12_ECONOMY_OR_SHIELD_BLINDNESS",
+      "name": "Economic Desynchronization & 2026 Outlaw/Regen/Bandit Shield Blindness",
+      "category": "Economy & Buy Phase",
+      "elo_scope": [
+        "Bronze",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Ascendant"
+      ],
+      "observable_cues": [
+        "Solo tilt-forces while teammates eco (breaking next-round 3,900/3,550 full-buy floor)",
+        "Buys Light/Regen Shield (125 EHP) into visible enemy Outlaw (140 body 1-shot) despite having credits for Heavy",
+        "Buys Outlaw into enemy Heavy Armor lobby, or hides alive with a pistol on lost Round 1 taking 1,000 cr survival penalty",
+        "Sits on 6,500-9,000 cr without dropping broke teammates, or leaves unspent credits on Round 12 / Match Point"
+      ],
+      "high_elo_alternative": "Sync team buys via 'Min Next Round' (keep 2000/1500/1000 cr for L1/L2/L3+ loss floors). Buy Heavy Armor vs Outlaws/Phantoms/5000+ cr; buy Regen Shield vs Vandals/chip/R2->R3 bonus. Force 100% on R12 and Match Point.",
+      "primary_coaches": [
+        "Konpeki",
+        "CHARLATAN",
+        "Dopai"
+      ],
+      "recommended_drills": [
+        "D13_BUY_PHASE_CHECKLIST"
+      ]
+    }
+  ],
+  "positive_mechanics_to_praise": [
+    "P01_CLEAN_DEADZONE_OR_2SS_DUEL",
+    "P02_INSTANT_TRADE_OR_CROSSFIRE",
+    "P03_STRONG_OFF_ANGLE_WITH_ESCAPE",
+    "P04_HIGH_IMPACT_FLUSH_SMOKE_OR_POP_FLASH",
+    "P05_DISCIPLINED_NUMBERS_OR_POSTPLANT_TIME",
+    "P06_SMART_MIDROUND_PIVOT_OR_INFO_LURK",
+    "P07_CLEAN_BUY_SYNC_OR_COUNTERBUY"
+  ]
+}

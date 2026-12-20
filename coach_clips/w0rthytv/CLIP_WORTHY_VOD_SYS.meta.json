@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_WORTHY_VOD_SYS",
+  "coach": "w0rthyTV",
+  "title": "From Hardstuck To Radiant - My VOD Review System",
+  "source_url": "https://www.youtube.com/watch?v=UqZR8rkeTkQ",
+  "start_sec": 21.0,
+  "end_sec": 67.0,
+  "duration_sec": 46.0,
+  "local_path": "coach_clips/w0rthytv/CLIP_WORTHY_VOD_SYS.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M01_AUTOPILOT_NO_INTENT"
+  ],
+  "drills": [
+    "D08_PRE_ROUND_INTENT_LOOP"
+  ],
+  "tags": [
+    "vod_review_system",
+    "autopilot"
+  ],
+  "transcript_excerpt": "Chapter: pre-review preparation",
+  "verified_ffprobe": true
+}

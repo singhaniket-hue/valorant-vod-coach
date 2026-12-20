@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_CHAR_CROSSHAIR",
+  "coach": "CHARLATAN",
+  "title": "How to Get PERFECT Crosshair Placement in Valorant",
+  "source_url": "https://www.youtube.com/watch?v=AcwskuUQiMY",
+  "start_sec": 62.0,
+  "end_sec": 111.0,
+  "duration_sec": 49.0,
+  "local_path": "coach_clips/charlatan/CLIP_CHAR_CROSSHAIR.mp4",
+  "clip_type": "drill_demo",
+  "mistakes": [
+    "M05_CROSSHAIR_TIGHT_OR_LOW",
+    "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP"
+  ],
+  "drills": [
+    "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+  ],
+  "tags": [
+    "crosshair_placement"
+  ],
+  "transcript_excerpt": "Chapter: importance of crosshair placement",
+  "verified_ffprobe": true
+}

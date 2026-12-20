@@ -1,0 +1,276 @@
+{
+  "drills": [
+    {
+      "id": "D01_DEADZONE_BENCHMARKS",
+      "name": "Woohoojin Deadzone & Movement Mastery Benchmark",
+      "target_mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK",
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+      ],
+      "mode": "Practice Range (Shooting Error Graph ON)",
+      "duration_min": 10,
+      "setup": "Enable Settings -> Video -> Stats -> Shooting Error = Graph Only. Equip Vandal or Guardian. Stand at medium distance from range bots.",
+      "protocol": [
+        "Strafe continuously left/right using pure A and D (never press W/S).",
+        "At each direction change, fire exactly 1 accurate bullet as velocity crosses 0 (<27.5% deadzone).",
+        "Zero blue movement-error spikes allowed on the graph. Repeat for 3 sets of 50 bots."
+      ],
+      "pass_benchmark": "25/30 Medium Bots with >=90% pure orange (accurate) bars and near-zero blue movement error spikes.",
+      "coach_source": "Woohoojin",
+      "preferred_clip_tags": [
+        "deadzone",
+        "movement_mastery",
+        "shooting_error_graph"
+      ]
+    },
+    {
+      "id": "D02_PURE_AD_PEEK_DM",
+      "name": "Pure A/D Perpendicular Peek & Slicing the Pie DM",
+      "target_mistakes": [
+        "M02_DIAGONAL_OR_WALK_PEEK"
+      ],
+      "mode": "Deathmatch (Vandal/Guardian)",
+      "duration_min": 10,
+      "setup": "Unbind or consciously forbid pressing W during any corner peek.",
+      "protocol": [
+        "Approach every corner with 2 steps back from the wall (far-wall angle advantage).",
+        "Pre-aim head height through the wall onto the first common angle.",
+        "Step out strictly using A or D, halt cleanly, fire 2-bullet burst, and slice to the next pocket."
+      ],
+      "pass_benchmark": "Zero diagonal W+A/W+D deaths across a full Deathmatch; clean stops before every shot.",
+      "coach_source": "CHARLATAN / Konpeki",
+      "preferred_clip_tags": [
+        "peeking",
+        "slicing_the_pie",
+        "movement"
+      ]
+    },
+    {
+      "id": "D03_OVERAIM_DRILL",
+      "name": "Woohoojin Overaim Movement-Aiming Drill",
+      "target_mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M04_INSTA_CROUCH_BEFORE_TAG"
+      ],
+      "mode": "Practice Range (Easy Bots -> Medium Bots)",
+      "duration_min": 10,
+      "setup": "Equip Sheriff or Vandal. Bots set to Easy/Medium with Armor ON.",
+      "protocol": [
+        "When a bot spawns, immediately strafe laterally while deliberately placing your crosshair slightly PAST the bot's head.",
+        "Let your lateral A/D movement carry your crosshair onto the head, stop cleanly, and fire a 1-2 bullet headshot.",
+        "Never freeze motionless while slowly dragging your mouse."
+      ],
+      "pass_benchmark": "28/30 Easy Bots cleanly, then 20+/30 Medium Bots using continuous movement-aim.",
+      "coach_source": "Woohoojin",
+      "preferred_clip_tags": [
+        "overaim",
+        "gunfight_hygiene"
+      ]
+    },
+    {
+      "id": "D04_TARGET_CONFIRM_DM",
+      "name": "zasko III 300ms Target Confirmation & Anti-Rush Drill",
+      "target_mistakes": [
+        "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "M05_CROSSHAIR_TIGHT_OR_LOW"
+      ],
+      "mode": "Deathmatch (Guardian / Vandal) + Optional KovaaK's",
+      "duration_min": 15,
+      "setup": "Play 1 Guardian-only DM followed by 1 Vandal DM. Optional KovaaK's: Tayden's Reflex Micro Flick (250ms).",
+      "protocol": [
+        "Focus your eyes directly on the enemy's head, not stiffly on your reticle.",
+        "Execute strictly: Peek -> Acquire -> Stop -> Fast Micro-Adjust -> Visually Confirm Crosshair-On-Head -> Click.",
+        "Never fire bullet 1 before visual confirmation; avoid robotic stutter-stepping after stopping."
+      ],
+      "pass_benchmark": "45%+ headshot rate in Guardian DM with minimal panic clicks; 75-85% accuracy on micro-flick trainer.",
+      "coach_source": "zasko III",
+      "preferred_clip_tags": [
+        "target_confirmation",
+        "300ms",
+        "whiffing"
+      ]
+    },
+    {
+      "id": "D05_UNBIND_CROUCH_2SS_DM",
+      "name": "Unbind Crouch + 2SS (Two-Strafe Slayer) Discipline DM",
+      "target_mistakes": [
+        "M04_INSTA_CROUCH_BEFORE_TAG"
+      ],
+      "mode": "Deathmatch (Vandal/Phantom)",
+      "duration_min": 15,
+      "setup": "Temporarily unbind Crouch for 2 consecutive Deathmatches (rebind before Ranked!).",
+      "protocol": [
+        "In every 10m-30m duel, strictly fire 2 bullets -> take 2-3 full lateral strafe steps (0.35s recoil reset) -> fire 2 bullets.",
+        "Vary strafe length so your head does not shuffle predictably in one spot.",
+        "Rebind Crouch for Ranked and allow crouch-spray ONLY inside 15m after confirming shot 1/2 tagged an isolated enemy."
+      ],
+      "pass_benchmark": "Complete 2 full DMs averaging >=25 kills without reflexive shot-1 crouching.",
+      "coach_source": "Slayerkey / Woohoojin",
+      "preferred_clip_tags": [
+        "2ss",
+        "gunfight_hygiene",
+        "crouch_spray"
+      ]
+    },
+    {
+      "id": "D06_HEAD_HEIGHT_WIDE_HOLD_DM",
+      "name": "188cm Head-Height & Wide-Offset Angle Holding Drill",
+      "target_mistakes": [
+        "M05_CROSSHAIR_TIGHT_OR_LOW",
+        "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP"
+      ],
+      "mode": "Deathmatch (Sheriff / Vandal)",
+      "duration_min": 10,
+      "setup": "Pick one map lane at a time; consciously reference Radianite crate tops and wall trims (188cm head level).",
+      "protocol": [
+        "Hold 1 to 1.5 player-widths wide off corners whenever you hear running footsteps.",
+        "Keep grip relaxed and click-time as the enemy runs into your reticle without dragging the mouse first.",
+        "Maintain head-level pre-aim continuously even while moving between areas."
+      ],
+      "pass_benchmark": "Under 20% body-only deaths; enemies consistently run into reticle instead of past it.",
+      "coach_source": "CHARLATAN / Slayerkey / zasko III",
+      "preferred_clip_tags": [
+        "crosshair_placement",
+        "angle_holding"
+      ]
+    },
+    {
+      "id": "D08_PRE_ROUND_INTENT_LOOP",
+      "name": "OD26 Anti-Autopilot & Pre-Round Intent Protocol",
+      "target_mistakes": [
+        "M01_AUTOPILOT_NO_INTENT",
+        "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "M08_BLIND_UTIL_DUMP"
+      ],
+      "mode": "Live Competitive / Swiftplay (Buy Phase Habit)",
+      "duration_min": 5,
+      "setup": "Place a sticky note or mental trigger on every Buy Phase barrier countdown.",
+      "protocol": [
+        "Before barriers drop, state out loud (even off-mic): (1) My exact starting angle/job, (2) My escape path if overwhelmed, (3) What trigger earns my finite utility.",
+        "Never hold knife or utility within 1.5s of an unchecked lane.",
+        "After any death, ask in 3 seconds: 'Was this mechanics, positioning, or timing?'"
+      ],
+      "pass_benchmark": "Zero deaths with utility/knife in hand and zero repeated identical losing holds over 3 games.",
+      "coach_source": "OD26 / w0rthyTV",
+      "preferred_clip_tags": [
+        "autopilot",
+        "comms",
+        "vod_review_system"
+      ]
+    },
+    {
+      "id": "D09_OFF_ANGLE_ROTATION",
+      "name": "w0rthyTV Escape-Capable Off-Angle Rotation Drill",
+      "target_mistakes": [
+        "M01_AUTOPILOT_NO_INTENT"
+      ],
+      "mode": "Custom Map Walkthrough + Competitive",
+      "duration_min": 10,
+      "setup": "Load your main map in Custom with Cheats ON.",
+      "protocol": [
+        "Identify 3 distinct defensive holds per site: 1 default anti-flash hold, 1 escape-capable off-angle (1 sidestep from cover), and 1 vertical/box off-angle.",
+        "Never repeat the same hold 2 rounds in a row in Ranked.",
+        "On mobility agents (Jett/Chamber/Reyna/Waylay/Yoru), pair off-angles with instant disengage."
+      ],
+      "pass_benchmark": "Rotate defensive starting positions every round; convert first-contact off-angle duels into untraded exits.",
+      "coach_source": "w0rthyTV / CHARLATAN",
+      "preferred_clip_tags": [
+        "off_angles",
+        "angle_holding"
+      ]
+    },
+    {
+      "id": "D10_TRADE_SCALING_VOD_CHECK",
+      "name": "Buddy-Chain Trade Spacing & Site Scaling Protocol",
+      "target_mistakes": [
+        "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+        "M10_POOR_TRADE_SPACING_OR_STAGGER"
+      ],
+      "mode": "Live Competitive / Unrated",
+      "duration_min": 10,
+      "setup": "Assign yourself a 'buddy' every attack round and retake (your Duelist or entry player).",
+      "protocol": [
+        "Stay 3-5m behind your buddy at a slight lateral offset matching their running/walking tempo.",
+        "Swing within 0.3-0.5s of their contact or death—never wait behind a chokepoint watching a smoke.",
+        "On retakes, verbally call 'Wait, regroup together' before peeking."
+      ],
+      "pass_benchmark": "Increase trade-kill participation and reduce untraded teammate deaths near you to near zero.",
+      "coach_source": "Dopai / OD26 / Slayerkey",
+      "preferred_clip_tags": [
+        "swing",
+        "scaling",
+        "trade_spacing",
+        "duelists"
+      ]
+    },
+    {
+      "id": "D11_SMOKE_FLUSH_CUSTOM",
+      "name": "Flush Smoke & Pop-Flash Timing Custom Lab",
+      "target_mistakes": [
+        "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+        "M08_BLIND_UTIL_DUMP"
+      ],
+      "mode": "Custom Game (Cheats ON, Ghost + Infinite Abilities)",
+      "duration_min": 10,
+      "setup": "Load your main agent on the map from your VOD.",
+      "protocol": [
+        "Practice placing defensive choke smokes so the inner edge sits dead-flush with the doorframe (zero bulge onto site, zero sliver gaps).",
+        "If playing a flash agent, practice banking pop-flashes so detonation occurs immediately on clearing cover—not floating across open air.",
+        "Practice 1 retake Spike-smoke + 1 post-plant Open vs Safe plant spot per site."
+      ],
+      "pass_benchmark": "5/5 flush smokes with zero bulge and zero edge gaps on both bombsites.",
+      "coach_source": "OD26 / Konpeki / Dopai",
+      "preferred_clip_tags": [
+        "smokes",
+        "flashing",
+        "utility"
+      ]
+    },
+    {
+      "id": "D12_MINIMAP_NUMBERS_CHECK",
+      "name": "Safe-Window Minimap Scan & Numbers Discipline Drill",
+      "target_mistakes": [
+        "M09_NUMBERS_DISCIPLINE_VIOLATION",
+        "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP"
+      ],
+      "mode": "Live Competitive / Swiftplay",
+      "duration_min": 10,
+      "setup": "Set Minimap: Keep Player Centered = OFF; Zoom out so full map is visible.",
+      "protocol": [
+        "Glance at the minimap every 2-3 seconds STRICTLY behind solid cover (never on an open angle).",
+        "After every killfeed icon, read the top alive count: if Man-UP -> group up / hold crossfire / play Spike timer; if Man-DOWN -> take proactive isolated 1v1.",
+        "In post-plant 1v1s, wait 2.5s after defuse tap (1.5s if higher-pitch half-defuse) then jiggle-peek."
+      ],
+      "pass_benchmark": "Zero deaths while checking minimap and zero solo-overheat throws in man-advantage rounds.",
+      "coach_source": "OD26 / Slayerkey / Dopai",
+      "preferred_clip_tags": [
+        "minimap",
+        "macro",
+        "gamesense",
+        "numbers"
+      ]
+    },
+    {
+      "id": "D13_BUY_PHASE_CHECKLIST",
+      "name": "5-Second 2026 Buy Phase Economy & Shield Audit",
+      "target_mistakes": [
+        "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+      ],
+      "mode": "Live Competitive (Every Buy Phase)",
+      "duration_min": 5,
+      "setup": "Press TAB in the first 5 seconds of every Buy Phase.",
+      "protocol": [
+        "Check Team Credits + 'Min Next Round' (keep >=2000/1500/1000 cr for L1/L2/L3+ loss streaks to guarantee 3,900 cr Rifle+Heavy or 3,550 cr Rifle+Regen).",
+        "Check Enemy Credits & Weapons: if enemy can run Outlaw (2,400) or multiple Phantoms -> Heavy Armor (1,000); vs Vandals/chip/R2->R3 bonus -> Regen Shield (650).",
+        "Drop teammates if >5,500 cr; force 100% on Round 12 and Match Point; check glowing enemy Ultimates."
+      ],
+      "pass_benchmark": "100% synced team buys and zero 140-dmg Outlaw one-shot deaths when Heavy Armor was affordable.",
+      "coach_source": "Konpeki / CHARLATAN / Dopai",
+      "preferred_clip_tags": [
+        "economy",
+        "warden",
+        "weapons"
+      ]
+    }
+  ]
+}

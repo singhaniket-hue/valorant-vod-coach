@@ -1,0 +1,26 @@
+{
+  "clip_id": "CLIP_PEEK_CLEAR_PT2",
+  "coach": "General_Seed",
+  "title": "How To PEEK & CLEAR Angles! Crosshair Placement Guide Part 2",
+  "source_url": "https://www.youtube.com/watch?v=McObrCzx4Tc",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/general_seed/CLIP_PEEK_CLEAR_PT2.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M02_DIAGONAL_OR_WALK_PEEK",
+    "M05_CROSSHAIR_TIGHT_OR_LOW"
+  ],
+  "drills": [
+    "D02_PURE_AD_PEEK_DM",
+    "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+  ],
+  "tags": [
+    "peeking",
+    "slicing_the_pie",
+    "crosshair_placement"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_WHJ_OVERAIM",
+  "coach": "Woohoojin",
+  "title": "Everything you need to master my overaim drill",
+  "source_url": "https://www.youtube.com/watch?v=q6qv17jgLY4",
+  "start_sec": 397.0,
+  "end_sec": 469.0,
+  "duration_sec": 72.0,
+  "local_path": "coach_clips/woohoojin/CLIP_WHJ_OVERAIM.mp4",
+  "clip_type": "drill_demo",
+  "mistakes": [
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+    "M04_INSTA_CROUCH_BEFORE_TAG"
+  ],
+  "drills": [
+    "D03_OVERAIM_DRILL"
+  ],
+  "tags": [
+    "overaim",
+    "gunfight_hygiene"
+  ],
+  "transcript_excerpt": "Chapter: issue #7: easy bots too easy, medium too hard",
+  "verified_ffprobe": true
+}

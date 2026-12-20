@@ -1,0 +1,26 @@
+{
+  "clip_id": "CLIP_DOPAI_208ACS",
+  "coach": "Dopai",
+  "title": "This Radiant has 208ACS but he's rank 18",
+  "source_url": "https://www.youtube.com/watch?v=yVV89rVas3E",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/dopai/CLIP_DOPAI_208ACS.mp4",
+  "clip_type": "pro_example",
+  "mistakes": [
+    "M09_NUMBERS_DISCIPLINE_VIOLATION",
+    "M10_POOR_TRADE_SPACING_OR_STAGGER"
+  ],
+  "drills": [
+    "D10_TRADE_SCALING_VOD_CHECK",
+    "D12_MINIMAP_NUMBERS_CHECK"
+  ],
+  "tags": [
+    "macro",
+    "trade_spacing",
+    "numbers"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

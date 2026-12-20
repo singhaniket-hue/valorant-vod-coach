@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_FLASH_GUIDE_3M",
+  "coach": "General_Seed",
+  "title": "Master Flashing in under 3 minutes | Valorant Flashing Guide",
+  "source_url": "https://www.youtube.com/watch?v=Suj6rF2QHqg",
+  "start_sec": 37.0,
+  "end_sec": 71.0,
+  "duration_sec": 34.0,
+  "local_path": "coach_clips/general_seed/CLIP_FLASH_GUIDE_3M.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M08_BLIND_UTIL_DUMP"
+  ],
+  "drills": [
+    "D11_SMOKE_FLUSH_CUSTOM"
+  ],
+  "tags": [
+    "flashing",
+    "utility"
+  ],
+  "transcript_excerpt": "Chapter: 0:46: stop flashing at head height",
+  "verified_ffprobe": true
+}

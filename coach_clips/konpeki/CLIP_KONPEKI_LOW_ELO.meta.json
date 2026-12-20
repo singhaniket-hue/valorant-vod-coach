@@ -1,0 +1,27 @@
+{
+  "clip_id": "CLIP_KONPEKI_LOW_ELO",
+  "coach": "Konpeki",
+  "title": "13 Most Common Low Elo Mistakes in Valorant",
+  "source_url": "https://www.youtube.com/watch?v=1ipFDyilXOc",
+  "start_sec": 133.0,
+  "end_sec": 194.0,
+  "duration_sec": 61.0,
+  "local_path": "coach_clips/konpeki/CLIP_KONPEKI_LOW_ELO.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+    "M11_UNFOCUSED_ROTATE_OR_UNSAFE_MINIMAP",
+    "M02_DIAGONAL_OR_WALK_PEEK"
+  ],
+  "drills": [
+    "D08_PRE_ROUND_INTENT_LOOP",
+    "D12_MINIMAP_NUMBERS_CHECK"
+  ],
+  "tags": [
+    "low_elo_mistakes",
+    "minimap",
+    "utility"
+  ],
+  "transcript_excerpt": "Chapter: inefficient utility usage",
+  "verified_ffprobe": true
+}

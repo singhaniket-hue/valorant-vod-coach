@@ -1,0 +1,62 @@
+{
+  "project": "valorant-vod-coach",
+  "max_retries_per_phase": 3,
+  "phases": [
+    {
+      "id": "P0_ENV_SETUP",
+      "title": "Environment & Dependency Setup",
+      "goal": "Create local .venv, verify ffmpeg/ffprobe, install tools/requirements.txt (plus optional rapidocr-onnxruntime / faster-whisper if fast wheels exist, skipping cleanly if not), and verify imports.",
+      "verify_cmd": "python tools/verify_phase.py --phase P0_ENV_SETUP",
+      "prompt_instructions": "Inspect OS, Python, ffmpeg, ffprobe, and yt-dlp. Create .venv in repo root, install tools/requirements.txt, and confirm yt-dlp works. If ffmpeg is missing, install via brew/apt/winget if possible or log clear guidance. Run verify_phase.py --phase P0_ENV_SETUP and update overnight/STATE.json + overnight/PROGRESS.md."
+    },
+    {
+      "id": "P1_COACH_CLIP_VAULT",
+      "title": "Build Coach Clip Harvester & Populate Local MP4 Vault",
+      "goal": "Implement tools/harvest_coach_clips.py following agent/CLIP_HARVESTER_PLAYBOOK.md, harvest >=12 surgical 20-90s playable H.264/AAC MP4 clips across >=4 of the 8 coaches into coach_clips/, and generate verified coach_clips/clips_index.json.",
+      "verify_cmd": "python tools/verify_phase.py --phase P1_COACH_CLIP_VAULT",
+      "prompt_instructions": "Read agent/CLIP_HARVESTER_PLAYBOOK.md, knowledge/coach_video_seeds.json, and schemas/clips_index_schema.json. Write tools/harvest_coach_clips.py and run it to harvest surgical 20-90s teaching & drill MP4 clips covering all core failure modes (M01-M12) and drills. Skip broken/unavailable URLs cleanly into coach_clips/skipped_videos.json and use fallback_discovery_queries if needed. Verify with python tools/verify_phase.py --phase P1_COACH_CLIP_VAULT."
+    },
+    {
+      "id": "P2_CORE_TOOLKIT",
+      "title": "Implement Deterministic VOD Ingestion, Segmentation, Evidence & Annotation Tools",
+      "goal": "Build tools/ingest_vod.py (YouTube + livestream slice + Google Drive via gdown + local MP4), tools/segment_rounds.py, tools/extract_evidence.py (buy frames, labeled minimap strips, 4-6 FPS labeled gunfight filmstrips, playable H.264 event MP4s + 0.5x slow-mo), and tools/annotate_frame.py (OpenCV/Pillow telestrator arrows/boxes/labels).",
+      "verify_cmd": "python tools/verify_phase.py --phase P2_CORE_TOOLKIT",
+      "prompt_instructions": "Read ARCHITECTURE.md, tools/hud_roi_default.json, and schemas/match_timeline_schema.json. Implement tools/ingest_vod.py, tools/segment_rounds.py, tools/extract_evidence.py, and tools/annotate_frame.py cleanly with CLI args, logging, and graceful fallbacks if optional OCR/Whisper aren't installed. Verify syntax and unit smoke tests, then run python tools/verify_phase.py --phase P2_CORE_TOOLKIT."
+    },
+    {
+      "id": "P3_REPORT_AND_VERIFY",
+      "title": "Build Offline HTML5 Dashboard Generator, Pipeline Validator & Reusable CLI",
+      "goal": "Implement templates/report.html.j2 (matching templates/report_design_spec.md), tools/build_html_report.py (self-contained offline bundle copying all assets locally), tools/verify_pipeline.py (schema + ffprobe + HTML link checker + optional headless browser test), and reusable analyze.sh / analyze.ps1 scripts for future YouTube/Drive VODs.",
+      "verify_cmd": "python tools/verify_phase.py --phase P3_REPORT_AND_VERIFY",
+      "prompt_instructions": "Read templates/report_design_spec.md and schemas/report_schema.json. Build templates/report.html.j2 with dark tactical UI, zero external CDN dependencies, interactive round filters, synchronized HTML5 video players, annotated frame lightbox, and drill cards. Build tools/build_html_report.py, tools/verify_pipeline.py, and analyze.sh + analyze.ps1. Verify with python tools/verify_phase.py --phase P3_REPORT_AND_VERIFY."
+    },
+    {
+      "id": "P4_TEST_VOD_DOWNLOAD",
+      "title": "Fetch Active Match Test Slice from @leoplayz2817 Livestream",
+      "goal": "Automatically locate an active Valorant gameplay window on https://www.youtube.com/@leoplayz2817/streams (with verified fallbacks in knowledge/test_target_leoplayz.json) and download a clean 12-18 minute match slice (5-10 playable rounds) to test_data/leoplayz_test_vod.mp4.",
+      "verify_cmd": "python tools/verify_phase.py --phase P4_TEST_VOD_DOWNLOAD",
+      "prompt_instructions": "Read knowledge/test_target_leoplayz.json and agent/STREAM_CALIBRATION_GUIDE.md. Use tools/ingest_vod.py to probe @leoplayz2817 streams, visually verify a timestamp inside an active Valorant match (not lobby/queue), and download a 12-18 minute slice into test_data/leoplayz_test_vod.mp4 with test_data/test_vod_meta.json. Verify with python tools/verify_phase.py --phase P4_TEST_VOD_DOWNLOAD."
+    },
+    {
+      "id": "P5_EXTRACT_AND_CALIBRATE",
+      "title": "Run Round Segmentation, Calibrate Stream ROIs & Build Evidence Packs",
+      "goal": "Inspect initial frames from test_data/leoplayz_test_vod.mp4 to calibrate HUD ROIs for any stream overlays/facecam/aspect ratio, run tools/segment_rounds.py and tools/extract_evidence.py, and verify >=4 complete rounds with clean buy_frame, minimap_strip, gunfight filmstrips, and event MP4 clips.",
+      "verify_cmd": "python tools/verify_phase.py --phase P5_EXTRACT_AND_CALIBRATE",
+      "prompt_instructions": "Read agent/STREAM_CALIBRATION_GUIDE.md. Extract 2 sample full frames from test_data/leoplayz_test_vod.mp4 and visually inspect them to create work/leoplayz_test/hud_roi_calibrated.json. Run segment_rounds.py and extract_evidence.py to produce work/leoplayz_test/match_timeline.json and all visual/video evidence packs. Visually spot-check the first round's buy_frame, minimap_strip, and filmstrip to confirm crops are clean; tune and re-run if misaligned. Verify with python tools/verify_phase.py --phase P5_EXTRACT_AND_CALIBRATE."
+    },
+    {
+      "id": "P6_FULL_AGENT_COACHING",
+      "title": "Execute Expert Round-by-Round AI VOD Analysis & Telestrator Overlays",
+      "goal": "Perform the complete Radiant-level VOD review of work/leoplayz_test/ following agent/ANALYZE_VOD_PLAYBOOK.md and agent/QUALITY_BAR.md, write output/leoplayz_test/report.json, render annotated freeze-frames via tools/annotate_frame.py, and map real verified coach MP4 clips.",
+      "verify_cmd": "python tools/verify_phase.py --phase P6_FULL_AGENT_COACHING",
+      "prompt_instructions": "Read agent/ANALYZE_VOD_PLAYBOOK.md, agent/QUALITY_BAR.md, knowledge/mechanics_ontology.json, knowledge/rank_router.json, knowledge/economy_weapon_meta_2026.json, knowledge/drills_catalog.json, and coach_clips/clips_index.json. Visually inspect EVERY round's buy_frame, minimap_strip, and event filmstrips in batches of 2-3 rounds. Write thorough, specific, timestamped round breakdowns, render telestrator overlays via tools/annotate_frame.py, synthesize top 2-3 recurring leaks + tailored daily drills, and save output/leoplayz_test/report.json. Verify with python tools/verify_phase.py --phase P6_FULL_AGENT_COACHING."
+    },
+    {
+      "id": "P7_BUILD_VERIFY_REPORT",
+      "title": "Build Final Offline HTML Dashboard, Full Verification & Morning Report",
+      "goal": "Compile output/leoplayz_test/report.html with all local player clips, annotated PNGs, and coach MP4 clips bundled in output/leoplayz_test/assets/, pass tools/verify_pipeline.py (zero broken assets/links), and write MORNING_REPORT.md.",
+      "verify_cmd": "python tools/verify_phase.py --phase P7_BUILD_VERIFY_REPORT",
+      "prompt_instructions": "Run tools/build_html_report.py --report output/leoplayz_test/report.json --output-dir output/leoplayz_test. Run tools/verify_pipeline.py --report-dir output/leoplayz_test and fix any missing asset, broken video, or HTML rendering issue. If playwright/chromium is installed, render a screenshot of report.html to verify visual polish. Write a concise, comprehensive MORNING_REPORT.md at repo root, then run python tools/verify_phase.py --phase P7_BUILD_VERIFY_REPORT and mark all phases completed in overnight/STATE.json."
+    }
+  ]
+}

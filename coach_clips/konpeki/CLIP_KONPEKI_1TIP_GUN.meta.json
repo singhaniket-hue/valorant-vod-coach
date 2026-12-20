@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_KONPEKI_1TIP_GUN",
+  "coach": "Konpeki",
+  "title": "1 Tip for Every Gun in Valorant",
+  "source_url": "https://www.youtube.com/watch?v=JZTow66UGZE",
+  "start_sec": 423.0,
+  "end_sec": 495.0,
+  "duration_sec": 72.0,
+  "local_path": "coach_clips/konpeki/CLIP_KONPEKI_1TIP_GUN.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M12_ECONOMY_OR_SHIELD_BLINDNESS"
+  ],
+  "drills": [
+    "D13_BUY_PHASE_CHECKLIST"
+  ],
+  "tags": [
+    "weapons",
+    "economy"
+  ],
+  "transcript_excerpt": "Chapter: phantom and vandal guide",
+  "verified_ffprobe": true
+}

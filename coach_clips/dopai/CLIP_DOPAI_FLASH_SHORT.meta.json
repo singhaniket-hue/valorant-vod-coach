@@ -1,0 +1,23 @@
+{
+  "clip_id": "CLIP_DOPAI_FLASH_SHORT",
+  "coach": "Dopai",
+  "title": "Start Flashing Like this on Phoenix",
+  "source_url": "https://www.youtube.com/shorts/Fe6N90tTgQ8",
+  "start_sec": 0.0,
+  "end_sec": 45.88,
+  "duration_sec": 45.88,
+  "local_path": "coach_clips/dopai/CLIP_DOPAI_FLASH_SHORT.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M08_BLIND_UTIL_DUMP"
+  ],
+  "drills": [
+    "D11_SMOKE_FLUSH_CUSTOM"
+  ],
+  "tags": [
+    "flashing",
+    "utility"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

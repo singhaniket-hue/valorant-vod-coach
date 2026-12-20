@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_ZASKO_WHIFF",
+  "coach": "zasko III",
+  "title": "3 Reasons You Keep Whiffing in Valorant",
+  "source_url": "https://www.youtube.com/watch?v=28yvjExaR80",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/zasko_iii/CLIP_ZASKO_WHIFF.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+    "M05_CROSSHAIR_TIGHT_OR_LOW"
+  ],
+  "drills": [
+    "D04_TARGET_CONFIRM_DM"
+  ],
+  "tags": [
+    "whiffing",
+    "target_confirmation"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

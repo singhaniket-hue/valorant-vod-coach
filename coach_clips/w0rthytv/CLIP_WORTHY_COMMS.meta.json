@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_WORTHY_COMMS",
+  "coach": "w0rthyTV",
+  "title": "The 3 Types Of Comms That Separate Radiant From Silver",
+  "source_url": "https://www.youtube.com/watch?v=8gn4FLTEQYo",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/w0rthytv/CLIP_WORTHY_COMMS.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M01_AUTOPILOT_NO_INTENT",
+    "M10_POOR_TRADE_SPACING_OR_STAGGER"
+  ],
+  "drills": [
+    "D08_PRE_ROUND_INTENT_LOOP"
+  ],
+  "tags": [
+    "comms",
+    "autopilot"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

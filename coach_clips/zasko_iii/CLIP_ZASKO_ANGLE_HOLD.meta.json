@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_ZASKO_ANGLE_HOLD",
+  "coach": "zasko III",
+  "title": "How to ACTUALLY angle hold properly (In-depth Breakdown)",
+  "source_url": "https://www.youtube.com/watch?v=eHFbWEQrbfY",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/zasko_iii/CLIP_ZASKO_ANGLE_HOLD.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M05_CROSSHAIR_TIGHT_OR_LOW",
+    "M01_AUTOPILOT_NO_INTENT"
+  ],
+  "drills": [
+    "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+  ],
+  "tags": [
+    "angle_holding",
+    "crosshair_placement"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

@@ -1,0 +1,25 @@
+{
+  "clip_id": "CLIP_WHJ_DEFAULT",
+  "coach": "Woohoojin",
+  "title": "What if a low rated team mastered a pro default?",
+  "source_url": "https://www.youtube.com/watch?v=dcUdmJpRac8",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/woohoojin/CLIP_WHJ_DEFAULT.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+    "M09_NUMBERS_DISCIPLINE_VIOLATION"
+  ],
+  "drills": [
+    "D10_TRADE_SCALING_VOD_CHECK"
+  ],
+  "tags": [
+    "default",
+    "macro",
+    "scaling"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

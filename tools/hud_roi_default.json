@@ -1,0 +1,72 @@
+{
+  "description": "Normalized [x1, y1, x2, y2] bounding boxes for standard 16:9 Valorant Player POV HUD. Calibrate into work/<match_id>/hud_roi_calibrated.json if stream has overlays or 4:3 framing.",
+  "aspect_ratio": "16:9",
+  "rois": {
+    "minimap": [
+      0.005,
+      0.01,
+      0.21,
+      0.36
+    ],
+    "top_scoreboard_and_clock": [
+      0.35,
+      0.005,
+      0.65,
+      0.085
+    ],
+    "top_ally_portraits": [
+      0.22,
+      0.005,
+      0.44,
+      0.075
+    ],
+    "top_enemy_portraits": [
+      0.56,
+      0.005,
+      0.78,
+      0.075
+    ],
+    "killfeed": [
+      0.74,
+      0.07,
+      0.995,
+      0.3
+    ],
+    "hp_and_shield": [
+      0.28,
+      0.89,
+      0.43,
+      0.97
+    ],
+    "abilities_bar": [
+      0.43,
+      0.89,
+      0.58,
+      0.98
+    ],
+    "ammo_and_weapon": [
+      0.6,
+      0.87,
+      0.98,
+      0.98
+    ],
+    "crosshair_center_zoom": [
+      0.38,
+      0.33,
+      0.62,
+      0.67
+    ],
+    "shooting_error_graph": [
+      0.78,
+      0.005,
+      0.995,
+      0.14
+    ],
+    "center_banner": [
+      0.3,
+      0.16,
+      0.7,
+      0.36
+    ]
+  }
+}

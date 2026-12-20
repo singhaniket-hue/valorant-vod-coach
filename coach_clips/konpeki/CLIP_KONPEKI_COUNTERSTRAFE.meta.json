@@ -1,0 +1,24 @@
+{
+  "clip_id": "CLIP_KONPEKI_COUNTERSTRAFE",
+  "coach": "Konpeki",
+  "title": "Is Counter Strafing IMPORTANT in VALORANT?",
+  "source_url": "https://www.youtube.com/watch?v=vsMH1Nz7ybg",
+  "start_sec": 175.0,
+  "end_sec": 242.0,
+  "duration_sec": 67.0,
+  "local_path": "coach_clips/konpeki/CLIP_KONPEKI_COUNTERSTRAFE.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M02_DIAGONAL_OR_WALK_PEEK"
+  ],
+  "drills": [
+    "D02_PURE_AD_PEEK_DM"
+  ],
+  "tags": [
+    "peeking",
+    "slicing_the_pie",
+    "movement"
+  ],
+  "transcript_excerpt": "Chapter: how to counter strafe",
+  "verified_ffprobe": true
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "round_number": 7,
+    "score_before": "7-11",
+    "side": "Attack",
+    "outcome": "Round Lost (7-12)",
+    "buy_audit": {
+      "player_loadout": "Carried Vandal + Upgraded Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 2,250 cr left",
+      "verdict": "Optimal",
+      "note": "Clean full buy with Heavy Armor (150 EHP) against rich rifle/Headhunter defense while preserving a 4,150 cr Min Next Round buffer."
+    },
+    "round_summary": "Match Round 19. Leo dry-walks out the side of enemy Omen's early A-Main smoke without clearing utility, then pushes solo out of his own dissipating Mid/Link smoke without slicing the close-right corner—dying in a 3.30 deg moving panic flick to Chamber's Headhunter (159 HS) with Cosmic Divide still unused as defenders reach 7-12 Match Point.",
+    "what_was_good": [
+      "Upgraded to Heavy Armor (150 EHP) with 2,250 cr banked so the entire team maintained Round 20 full-buy economy even after losing Round 19."
+    ],
+    "moments": [
+      {
+        "moment_id": "R07_M01",
+        "timestamp_sec": 526.0,
+        "polarity": "mistake",
+        "mistake_id": "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+        "category": "Positioning & Utility",
+        "headline": "Ignoring Enemy Haunt Eye + Dry-Stepping Out of Enemy Omen Smoke",
+        "what_happened": "At 08:44.0–08:46.7, enemy Fade threw a Haunt eye into A-Main arch followed by Omen's smoke; instead of shooting the 1-HP eye immediately, you backed into the smoke and then dry-walked out its right edge (08:46.5) with zero flash or teammate spacing.",
+        "why_it_mattered": "Emerging dry from an enemy smoke gives defenders a massive visibility timing advantage—your gun barrel and shoulder render outside the gray smoke veil ~200ms before your own screen clears.",
+        "better_choice": "Snap 1 Vandal bullet onto the Fade Haunt eye before it lands (08:44.2), hold behind hard arch cover until Omen's 15s smoke fades, or ask Reyna/Fade for utility before crossing.",
+        "high_elo_approach": "Destroy recon eyes immediately on flight arc so defenders gain zero count info, and never dry-push through an enemy smoke perimeter without blinding the holder.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_07/r07_setup_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_07/r07_setup_slowmo.mp4",
+        "coach_clip_id": "CLIP_SLAYER_SHOOT_SLOWER"
+      },
+      {
+        "moment_id": "R07_M02",
+        "timestamp_sec": 552.8,
+        "polarity": "mistake",
+        "mistake_id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "category": "Movement & Peeking",
+        "headline": "Solo Smoke Exit Without Slicing Close-Right + 3.30° Moving Panic Shot vs. Chamber",
+        "what_happened": "At 09:10.8–09:12.3 (1:06 remaining, 5v5, Cosmic Divide READY), you walked solo out of your fading Mid/Link Nebula staring straight ahead into deep CT while ignoring the 90-degree close-right pocket. Chamber was tucked close-right, forcing a moving panic flick that spiked a 3.30 deg blue bar on your Shooting Error Graph as Chamber 1-tapped you with Headhunter (159 HS, 0 dmg dealt).",
+        "why_it_mattered": "Giving enemy top-frag Chamber a free untraded 5v4 first pick while dying with Cosmic Divide + 3 stars unused handed the defense 7-12 Match Point.",
+        "better_choice": "Never lurk solo through your own Mid smoke as sole Controller with Cosmic Divide READY; if clearing that archway, slice the pie with pure A-key steps starting from the close-right 90-degree pocket outward.",
+        "high_elo_approach": "Radiant players clear unknown archways radially from closest threat to deepest ('slicing the pie' with perpendicular A/D bursts), and an Astra holding 7/7 ult stays alive behind her entry pack to drop Cosmic Divide on site.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_07/r07_duel_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_07/r07_duel_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r07_m02_annotated.png",
+        "annotation_spec": {
+          "timestamp_sec": 552.05,
+          "actual_point": [
+            0.5,
+            0.5
+          ],
+          "label_actual": "Crosshair tunnel-visioned deep CT while moving",
+          "expected_point": [
+            0.835,
+            0.435
+          ],
+          "label_expected": "Slice close-right Chamber head first (pure A-key stop)",
+          "boxes": [
+            {
+              "rect": [
+                0.805,
+                0.39,
+                0.865,
+                0.64
+              ],
+              "color": "red",
+              "label": "Uncleared Chamber Headhunter"
+            }
+          ],
+          "caption": "Slice close-right 90-degree pockets first before exposing to deep CT—never dry-walk solo out of smoke with Cosmic Divide READY."
+        },
+        "coach_clip_id": "CLIP_PEEK_CLEAR_PT2"
+      }
+    ]
+  },
+  {
+    "round_number": 8,
+    "score_before": "7-12",
+    "side": "Attack",
+    "outcome": "Round Won (8-12)",
+    "buy_audit": {
+      "player_loadout": "Vandal (2,900 cr) + Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 250 cr left",
+      "verdict": "Optimal",
+      "note": "100% synced 5-rifle + Heavy Armor Match-Point full buy across the entire team (all 5 attackers spent down to 50–250 cr). TAB explicitly showed enemy Chamber at 5,600 cr (Operator money!)."
+    },
+    "round_summary": "Match Round 20 (First Match Point Saved, 7-12 -> 8-12). Leo secures a crisp 160-dmg Vandal headshot on Fade and smartly survives Vyse's Steel Garden primary-weapon jam behind Mid cover, but immediately dry-swings wide into Chamber's confirmed 5,600-cr Operator (150 body death) while STILL holding Cosmic Divide READY + 4 stars; Jett and Fade clutch the B post-plant to survive 8-12.",
+    "what_was_good": [
+      "Secured an early 160-dmg Vandal headshot pick onto enemy Fade (DS ク) in Mid.",
+      "Calm survival discipline during enemy Vyse's Steel Garden ultimate (11:36–11:38): immediately tucked behind the stone arch pillar with Classic out until the primary-jam debuff expired."
+    ],
+    "moments": [
+      {
+        "moment_id": "R08_M01",
+        "timestamp_sec": 698.0,
+        "polarity": "good_play",
+        "category": "Positioning & Discipline",
+        "headline": "Composed Cover Discipline Waiting Out Vyse Steel Garden Primary Jam",
+        "what_happened": "At 11:36.0–11:38.0, when enemy Vyse cast Steel Garden jamming your Vandal in Mid (4v4), you immediately drew your Classic, tucked tight behind the right stone pillar avoiding wide exposure, and re-equipped your Vandal the instant the jam cleared.",
+        "why_it_mattered": "Refusing to ego-fight rifles with a jammed primary against a Vyse ultimate push preserved your life and kept the round even at 4v4.",
+        "better_choice": "Right after re-equipping Vandal behind that pillar at 11:38.0, spend 1 of your 4 unused stars or Cosmic Divide to smoke off deep Mid before re-peeking!",
+        "high_elo_approach": "Survive the ultimate debuff behind hard cover, then immediately reset the angle with Controller utility before taking the follow-up rifle peek.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_08/r08_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_08/r08_e01_slowmo.mp4",
+        "coach_clip_id": "CLIP_WORTHY_OFF_ANGLES"
+      },
+      {
+        "moment_id": "R08_M02",
+        "timestamp_sec": 699.8,
+        "polarity": "mistake",
+        "mistake_id": "M02_DIAGONAL_OR_WALK_PEEK",
+        "category": "Movement & Utility",
+        "headline": "Dry Diagonal Swing Into Confirmed 5,600-cr Chamber Operator With 4 Stars + Ult Unused",
+        "what_happened": "At 11:38.5–11:39.5, 1.5s after surviving Steel Garden on 7-12 Match Point—with Cosmic Divide READY and all 4 Astra stars still in your HUD—you diagonally swung wide out of the left Mid arch directly into Chamber's posted Operator (150 body shot kill).",
+        "why_it_mattered": "TAB at 10:56 showed Chamber sitting on 5,600 credits (guaranteed Operator). Dry-swinging the longest Mid lane on Match Point with 4 unused smokes + Cosmic Divide nearly ended the entire match at 7-13.",
+        "better_choice": "Drop one Nebula smoke onto deep Mid arch (or cast Cosmic Divide to lock out Chamber's Op completely) and scale with Jett/Fade toward B.",
+        "high_elo_approach": "Against a confirmed Operator on Match Point, dry 5.40 m/s rifle swings are strictly banned—smoke the Op line, jump-spot if probing info, or wall it off with Cosmic Divide.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_08/r08_duel_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_08/r08_duel_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r08_m02_annotated.png",
+        "annotation_spec": {
+          "timestamp_sec": 699.1,
+          "actual_point": [
+            0.5,
+            0.5
+          ],
+          "label_actual": "Dry diagonal swing into 5,600-cr Chamber Operator",
+          "expected_point": [
+            0.38,
+            0.49
+          ],
+          "label_expected": "Stay behind arch & smoke deep Mid / Cosmic Divide first!",
+          "boxes": [
+            {
+              "rect": [
+                0.39,
+                0.83,
+                0.61,
+                0.9
+              ],
+              "color": "red",
+              "label": "4 Stars + Cosmic Divide unused on Match Point!"
+            }
+          ],
+          "caption": "Never dry-peek a confirmed 5,600-cr Chamber Operator in Mid while holding 4 unused Astra stars and Cosmic Divide on Match Point."
+        },
+        "coach_clip_id": "CLIP_KONPEKI_COUNTERSTRAFE"
+      }
+    ]
+  },
+  {
+    "round_number": 9,
+    "score_before": "8-12",
+    "side": "Attack",
+    "outcome": "Round Won (9-12)",
+    "buy_audit": {
+      "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars (Cosmic Divide READY) | 50 cr left",
+      "verdict": "Optimal",
+      "note": "Exact 3,550-cr Vandal + Regen Shield full buy on Match Point leaving 50 cr (3,600 total budget could not afford Heavy Armor). All 5 attackers entered armed with Vandals + armor + 3 ultimates READY (Astra, Jett, Reyna)."
+    },
+    "round_summary": "Match Round 21 (Second Match Point Saved, 8-12 -> 9-12). Seven seconds into the round—right after Vyse picks off Reyna—Leo dry-swings the Mid archway carrying the Spike on his back with Cosmic Divide READY and all 4 stars unused, getting 1-tapped by enemy Fade (159 Phantom HS) before Cypher, Fade, and Jett pull off a heroic 3v5 comeback to 9-12.",
+    "what_was_good": [
+      "Clean 3,550-cr Match-Point budget allocation preserving Vandal + Regen Shield + all 4 stars without forcing a downgrade to Bulldog."
+    ],
+    "moments": [
+      {
+        "moment_id": "R09_M01",
+        "timestamp_sec": 808.0,
+        "polarity": "mistake",
+        "mistake_id": "M01_AUTOPILOT_NO_INTENT",
+        "category": "Positioning & Macro",
+        "headline": "Dry-Swinging Mid 8s Into Match Point Carrying Spike + Cosmic Divide READY",
+        "what_happened": "At 13:26.0–13:27.5 (8 seconds after barriers dropped at 8-12 Match Point, 1 second after Reyna died making it 4v5), you dry-peeked the Mid archway with the Spike on your back, Cosmic Divide READY, all 4 stars unused, and your crosshair hugging the right doorway edge at neck level—getting instant 1-tapped by Fade's Phantom (159 HS, 0 shots fired, SPIKE CARRIER KILLED).",
+        "why_it_mattered": "Dying untraded in Mid 8 seconds into Match Point drops the Spike in contested territory, turns a 4v5 into a 3v5, and deletes 4 smokes + Cosmic Divide from your team's entire round.",
+        "better_choice": "The moment Reyna dies at 13:26.2 (4v5 on Match Point), halt behind Mid cover, drop the Spike safely or group with Fade/Cypher, and cast Cosmic Divide + smokes to manufacture an isolated site plant.",
+        "high_elo_approach": "As Spike-carrying Controller with a 7-point ultimate on Match Point, your life IS the win condition: zero dry untraded Mid ego-peeks—force defenders through your smokes and Cosmic Divide before taking a traded rifle fight.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_09/r09_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_09/r09_e01_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r09_m01_annotated.png",
+        "annotation_spec": {
+          "timestamp_sec": 807.22,
+          "actual_point": [
+            0.5,
+            0.51
+          ],
+          "label_actual": "Tight low reticle + dry-peeking Mid carrying Spike!",
+          "expected_point": [
+            0.453,
+            0.195
+          ],
+          "label_expected": "Elevated Fade head (or hold cover & cast Cosmic Divide!)",
+          "boxes": [
+            {
+              "rect": [
+                0.425,
+                0.155,
+                0.495,
+                0.385
+              ],
+              "color": "red",
+              "label": "Enemy Fade 159 Phantom HS"
+            }
+          ],
+          "caption": "On 8-12 Match Point after losing Reyna (4v5), never dry-swing Mid carrying the Spike with Cosmic Divide and 4 stars unspent."
+        },
+        "coach_clip_id": "CLIP_ZASKO_ANGLE_HOLD"
+      },
+      {
+        "moment_id": "R09_M02",
+        "timestamp_sec": 845.0,
+        "polarity": "missed_opportunity",
+        "mistake_id": "M08_BLIND_UTIL_DUMP",
+        "category": "Utility & Teamplay",
+        "headline": "Teammates Forced to Entry 3v5 Into Dry Sightlines Without Controller Smokes",
+        "what_happened": "At 14:03–14:05.7 (spectating Fade during the 3v5 recovery), Fade and Cypher had to burn Nightfall + Prowlers + raw dry-peeks across multiple un-smoked sightlines to claw back the dropped Spike and trade Vyse and Phoenix.",
+        "why_it_mattered": "Even though Fade, Cypher, and Jett heroically won the 3v5 to reach 9-12, forcing teammates to take multi-angle dry duels without a single Astra smoke succeeds <15% of the time in Ascendant/Immortal.",
+        "better_choice": "Stay alive as second/third contact behind Fade so your 4 stars + Cosmic Divide turn late-round executes into isolated 1v1 post-plants.",
+        "high_elo_approach": "Controller survival value scales exponentially late in the round: an Astra alive at 0:45 with 2 regenerating Nebulas + Gravity Well pull dictates post-plant Spike denial automatically.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_09/r09_e03_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_09/r09_e03_slowmo.mp4",
+        "coach_clip_id": "CLIP_DOPAI_BURST_DEAD"
+      }
+    ]
+  }
+]

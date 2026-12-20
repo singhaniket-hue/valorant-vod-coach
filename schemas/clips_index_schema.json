@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CoachClipsIndex",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "clips"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string"
+    },
+    "clips": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "clip_id",
+          "coach",
+          "title",
+          "source_url",
+          "start_sec",
+          "end_sec",
+          "duration_sec",
+          "local_path",
+          "clip_type",
+          "mistakes",
+          "drills",
+          "tags",
+          "verified_ffprobe"
+        ],
+        "properties": {
+          "clip_id": {
+            "type": "string"
+          },
+          "coach": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "start_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_sec": {
+            "type": "number",
+            "minimum": 1
+          },
+          "duration_sec": {
+            "type": "number",
+            "minimum": 5
+          },
+          "local_path": {
+            "type": "string"
+          },
+          "clip_type": {
+            "type": "string",
+            "enum": [
+              "concept_explanation",
+              "drill_demo",
+              "pro_example",
+              "mistake_example"
+            ]
+          },
+          "mistakes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "drills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "transcript_excerpt": {
+            "type": "string"
+          },
+          "patch_note": {
+            "type": "string"
+          },
+          "verified_ffprobe": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

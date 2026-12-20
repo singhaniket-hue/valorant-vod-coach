@@ -1,0 +1,220 @@
+[
+  {
+    "round_number": 4,
+    "score_before": "5-10",
+    "side": "Attack",
+    "outcome": "Round Lost (5-11)",
+    "buy_audit": {
+      "player_loadout": "Vandal (2,900 cr) + Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 1,650 cr left",
+      "verdict": "Suboptimal",
+      "note": "Personal rifle+Heavy buy is fine against Chamber's 4,700 cr / Tour De Force, but TAB at 04:08 showed entry Jett broke at 2,250 cr while you started with 6,000 cr (1,650 unspent) and Reyna had 4,800 cr—team failed to coordinate a rifle drop for Jett."
+    },
+    "round_summary": "Match Round 16 (First Full Gun Round). Leo holds Cosmic Divide READY despite enemy Chamber having Operator/Tour De Force; Chamber snipes entry Jett on A, Leo trades Phoenix with a 160-dmg Vandal headshot, then walks up A stairs with low pre-aim and dies in a 1.53 deg moving spray to Vyse (5-11).",
+    "what_was_good": [
+      "Crisp stationary 160-dmg Vandal headshot onto Phoenix at 04:56.0 to equalize the round at 4v4 after Jett fell to Chamber."
+    ],
+    "moments": [
+      {
+        "moment_id": "R04_M01",
+        "timestamp_sec": 279.0,
+        "polarity": "missed_opportunity",
+        "mistake_id": "M12_ECONOMY_OR_SHIELD_BLINDNESS",
+        "category": "Utility & Macro",
+        "headline": "Holding Cosmic Divide READY Into Confirmed 4,700-cr Chamber Sniper on A",
+        "what_happened": "At 04:37–04:39, with TAB confirming enemy Chamber had 4,700 credits + Tour De Force READY at 5-10, you placed two standard stars on A and pocketed Cosmic Divide (7/7 READY); 17 seconds later Chamber sniped entry Jett on A.",
+        "why_it_mattered": "Chamber Operator/Tour De Force thrives on multi-elevation A-Site sightlines that two round smokes cannot fully seal; holding a 7-point Controller ult at a 5-10 deficit surrenders free first-pick value to their 24-kill carry.",
+        "better_choice": "Cast Cosmic Divide immediately on the A execute to slice off Heaven/CT sniper lanes so your team plants 5v5 without giving Chamber an Op line.",
+        "high_elo_approach": "Radiant Controllers treat TAB ultimate + economy tracking as an automatic trigger: enemy Chamber >=4,700 cr or Tour De Force READY = immediate Cosmic Divide wall on the target site.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_04/r04_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_04/r04_e01_slowmo.mp4",
+        "coach_clip_id": "CLIP_CHAR_THINK_RADIANT"
+      },
+      {
+        "moment_id": "R04_M02",
+        "timestamp_sec": 298.0,
+        "polarity": "mistake",
+        "mistake_id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "category": "Aim & Movement",
+        "headline": "Waist-Low Stair Pre-Aim + 1.53° Blue Movement-Error Spray vs. Vyse",
+        "what_happened": "At 04:56.7–04:57.7, after killing Phoenix, you walked forward up the A-Site stone steps with your crosshair dropped at stair-floor height (y=0.50 vs. upper platform head level y=0.39). When Vyse peeked the top step, you fired while still moving—triggering a massive 1.53 deg blue bar on your Shooting Error Graph (40 dmg body tag vs. Vyse's 280 dmg Vandal kill).",
+        "why_it_mattered": "Combining low vertical pre-aim on stairs with shooting above the 27.5% deadzone destroyed first-bullet accuracy (0.25 deg stationary FSA blown out to 1.53 deg!), leaving Fade and Cypher to get swept 1-by-1 by Vyse.",
+        "better_choice": "Elevate your reticle to 188cm above the top stair tread BEFORE stepping up, slice the upper ledge purely with A/D, and come to a complete stop (<27.5% speed) before firing a 2-bullet head burst.",
+        "high_elo_approach": "Whenever clearing upward elevation (stairs/ramps), pre-elevate crosshair to the upper horizon + head height and step laterally so any duel starts on head level with zero vertical flick or W-key movement error.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_04/r04_e02_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_04/r04_e02_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r04_m02_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_04/r04_e02_keyframe.jpg",
+          "timestamp_sec": 297.75,
+          "actual_point": [
+            0.54,
+            0.65
+          ],
+          "label_actual": "Low stair reticle + firing while moving (1.53 deg blue error)",
+          "expected_point": [
+            0.514,
+            0.485
+          ],
+          "label_expected": "Stop <27.5% velocity + pre-aim Vyse 188cm head level",
+          "boxes": [
+            {
+              "rect": [
+                0.91,
+                0.19,
+                0.99,
+                0.27
+              ],
+              "color": "red",
+              "label": "1.53 deg Blue Move Error!"
+            }
+          ],
+          "sightlines": [
+            {
+              "line": [
+                0.36,
+                0.485,
+                0.64,
+                0.485
+              ],
+              "color": "cyan",
+              "label": "Upper platform head line"
+            }
+          ],
+          "caption": "Pre-elevate crosshair for stair height and halt completely below 27.5% velocity before clicking shot 1 (avoiding 1.53 deg blue movement spread)."
+        },
+        "coach_clip_id": "CLIP_WHJ_MOVE_1"
+      }
+    ]
+  },
+  {
+    "round_number": 5,
+    "score_before": "5-11",
+    "side": "Attack",
+    "outcome": "Round Won (6-11)",
+    "buy_audit": {
+      "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars (Cosmic Divide READY) | 100 cr left",
+      "verdict": "Suboptimal",
+      "note": "Severe 3-Force / 2-Eco team split at 5-11: Astra (100 left), Jett (0 left), and Reyna (100 left) forced to zero while Fade (Classic, 1,250 cr, Nightfall READY) and Cypher (Sheriff, 2,650 cr) saved. Call one unified 5-man ult force or one unified 5-man save."
+    },
+    "round_summary": "Match Round 17 (Desynced 5-11 Force). Despite a fractured 3-gun / 2-pistol buy, Leo casts a decisive diagonal Cosmic Divide across Mid/B-CT right off barrier drop and trades a 160-dmg Vandal headshot onto Omen (+40 tag on Fade), allowing Jett and Cypher to secure the B post-plant for 6-11.",
+    "what_was_good": [
+      "Decisive barrier-drop Cosmic Divide (05:42.5) bisecting Corrode Mid/B-CT to neutralize the enemy's 5,000+ credit rifle advantage.",
+      "Converted a 160-dmg Vandal headshot onto enemy Controller Omen plus 40 chip onto Fade during the Mid-to-B split before getting traded, setting up a winning 2v2 post-plant."
+    ],
+    "moments": [
+      {
+        "moment_id": "R05_M01",
+        "timestamp_sec": 343.0,
+        "polarity": "good_play",
+        "category": "Utility & Macro",
+        "headline": "Game-Saving Barrier-Drop Cosmic Divide Slicing Mid-to-B Split",
+        "what_happened": "At 05:42.0–05:43.7, immediately as barriers dropped at 5-11, you cast Cosmic Divide diagonally across Mid and B-CT, blocking defender crossfires and audio so your half-buy squad could crunch B Site safely.",
+        "why_it_mattered": "That single ultimate erased the defenders' weapon superiority across half the map and prevented the enemy from hitting 12 Match Point.",
+        "better_choice": "Pair this exact ult call in Buy Phase with a verbal 'All 5 force with Cosmic Divide + Fade Nightfall' comm so Fade and Cypher aren't left holding pistols.",
+        "high_elo_approach": "When investing a 7-point Controller ultimate at 5-11, synchronize team economy and layer Initiator ult (Fade Nightfall was also READY) for a guaranteed round conversion.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_05/r05_e01_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_05/r05_e01_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r05_m01_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_05/r05_e01_keyframe.jpg",
+          "timestamp_sec": 342.75,
+          "expected_point": [
+            0.58,
+            0.45
+          ],
+          "label_expected": "Diagonal Cosmic Divide isolates Mid-to-B lane",
+          "boxes": [
+            {
+              "rect": [
+                0.01,
+                0.035,
+                0.2,
+                0.345
+              ],
+              "color": "green",
+              "label": "Clean Mid/B split behind wall"
+            }
+          ],
+          "caption": "High-impact Cosmic Divide placement off barrier drop—replicate this proactive ult commitment whenever Chamber has an Op."
+        },
+        "coach_clip_id": "CLIP_WORTHY_COMMS"
+      }
+    ]
+  },
+  {
+    "round_number": 6,
+    "score_before": "6-11",
+    "side": "Attack",
+    "outcome": "Round Won (7-11)",
+    "buy_audit": {
+      "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars | 50 cr left",
+      "verdict": "Optimal",
+      "note": "Exact 2026 Patch 13.11 3,550-cr Rifle+Regen threshold mastery: entering Buy Phase with 3,600 total credits (300 cr short of Heavy Armor's 3,900 floor), selecting Regen Shield (650 cr) preserved full Vandal + 4-star utility."
+    },
+    "round_summary": "Match Round 18. Smart opening star conditioning on A sets up a mid-round A hit, but Leo detaches in Mid/B-Link running knife-out for over 8 seconds—and opens full-screen TAB in a live doorway—while all four teammates brawl 4v4 on A Site (Cypher clutches out 7-11).",
+    "what_was_good": [
+      "Sharp 3,550-cr Vandal + Regen Shield threshold buy at 3,600 total credits without sacrificing a single Astra star.",
+      "Good early-round star conditioning on A from safe spawn cover (07:24–07:26) before drawing Vandal."
+    ],
+    "moments": [
+      {
+        "moment_id": "R06_M01",
+        "timestamp_sec": 461.0,
+        "polarity": "mistake",
+        "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "category": "Movement & Positioning",
+        "headline": "Pulling Knife Out Exposed Past Uncleared Mid Archway",
+        "what_happened": "At 07:40.7 (1:23 remaining), while crossing Mid toward connector, you switched from Vandal to your Kuronami Melee while directly exposed to the un-smoked Mid archway sightline with your reticle aimed waist-high at a crate.",
+        "why_it_mattered": "At 6.75 m/s melee vs. 5.40 m/s rifle speed, running 5m across an open Mid gap saves <0.2s while incurring a lethal 1.0s Vandal re-equip penalty if Chamber or Omen lurks Mid.",
+        "better_choice": "Keep Vandal shouldered at head height while crossing every open Mid sightline; only pull knife once completely enclosed behind spawn/link stone walls with teammate vision cones ahead.",
+        "high_elo_approach": "Radiant players treat every un-smoked Mid gap as a live duel until a teammate's vision cone actively holds it—never trading 1.0s of gun readiness for 0.18s of movement speed.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_06/r06_e02_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_06/r06_e02_slowmo.mp4",
+        "annotated_frame_path": "output/leoplayz_test/annotated/r06_m01_annotated.png",
+        "annotation_spec": {
+          "source_image": "work/leoplayz_test/rounds/round_06/r06_e02_keyframe.jpg",
+          "timestamp_sec": 460.75,
+          "actual_point": [
+            0.5,
+            0.54
+          ],
+          "label_actual": "Pulling melee out in front of open Mid doorway",
+          "expected_point": [
+            0.49,
+            0.5
+          ],
+          "label_expected": "Keep Vandal locked on doorway head level until past cover",
+          "boxes": [
+            {
+              "rect": [
+                0.45,
+                0.44,
+                0.53,
+                0.62
+              ],
+              "color": "red",
+              "label": "Uncovered Mid doorway sightline"
+            }
+          ],
+          "caption": "Never pull out melee while crossing an un-smoked Mid doorway—the 1.0s Vandal equip delay is fatal against any proactive defender peek."
+        },
+        "coach_clip_id": "CLIP_KONPEKI_LOW_ELO"
+      },
+      {
+        "moment_id": "R06_M02",
+        "timestamp_sec": 469.0,
+        "polarity": "mistake",
+        "mistake_id": "M10_POOR_TRADE_SPACING_OR_STAGGER",
+        "category": "Teamplay & Awareness",
+        "headline": "8-Second Knife Rotate + Full-Screen TAB Open During Live Site Fight",
+        "what_happened": "From 07:41 through 07:49.7, as Reyna, Cypher, Fade, and Jett traded kills in a chaotic 4v4 on A Site, you sprinted through B-Link/Mid 18m away with your knife out for 8+ straight seconds and opened the full-screen TAB scoreboard at 07:49.5 while enemy Vyse was still alive in a 3v1.",
+        "why_it_mattered": "Arriving 8 seconds late removes your rifle from the site trade chain (forcing Cypher to multikill to bail out the round), and covering your screen with TAB while running knife-out in a live 3v1 gifts lurkers free untraded picks.",
+        "better_choice": "Match your team's A-hit tempo within 3–5m behind the second entry so your rifle participates in the site take, and strictly forbid pressing TAB until the post-round banner appears.",
+        "high_elo_approach": "If lurking/conditioning Mid, hold a rifle cut-off angle that punishes B-to-A defender rotations; if rotating to join the execute, arrive synchronized before the entry Duelist commits.",
+        "player_clip_path": "work/leoplayz_test/rounds/round_06/r06_e03_clip.mp4",
+        "slowmo_clip_path": "work/leoplayz_test/rounds/round_06/r06_e03_slowmo.mp4",
+        "coach_clip_id": "CLIP_DOPAI_208ACS"
+      }
+    ]
+  }
+]

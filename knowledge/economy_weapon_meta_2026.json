@@ -1,0 +1,136 @@
+{
+  "patch": "13.11 (Season 2026 Act 6, December 2026)",
+  "shields": {
+    "light": {
+      "cost": 400,
+      "instant_ehp": 125,
+      "max_round_ehp": 125,
+      "absorption_pct": 66
+    },
+    "regen": {
+      "cost": 650,
+      "instant_ehp": 125,
+      "max_round_ehp": 175,
+      "active": 25,
+      "reserve_pool": 50,
+      "absorption_pct": 100,
+      "regen_delay_sec": 3.0,
+      "immune_to_decay": true,
+      "carries_over_rounds": true
+    },
+    "heavy": {
+      "cost": 1000,
+      "instant_ehp": 150,
+      "max_round_ehp": 150,
+      "absorption_pct": 66
+    }
+  },
+  "economy_constants": {
+    "start_credits": 800,
+    "max_credits": 9000,
+    "ot_credits": 5000,
+    "win_reward": 3000,
+    "loss_streak_rewards": [
+      1900,
+      2400,
+      2900
+    ],
+    "kill_reward": 200,
+    "spike_plant_team_reward": 300,
+    "spike_defuse_extra_credits": 0,
+    "survival_loss_penalty_flat": 1000,
+    "full_buy_rifle_heavy_floor": 3900,
+    "full_buy_rifle_regen_floor": 3550,
+    "eco_save_floors_for_heavy": {
+      "loss_1_next_1900": 2000,
+      "loss_2_next_2400": 1500,
+      "loss_3plus_next_2900": 1000
+    }
+  },
+  "spike_constants": {
+    "plant_sec": 4.0,
+    "detonation_sec": 45.0,
+    "full_defuse_sec": 7.0,
+    "half_defuse_sec": 3.5,
+    "white_ring_cutoff_sec": 7.0,
+    "footstep_and_blast_radius_m_approx": 35,
+    "plant_defuse_audio_radius_m_approx": 60,
+    "spike_drop_audio_radius_m_approx": 50
+  },
+  "movement_constants": {
+    "melee_speed_ms": 6.75,
+    "rifle_speed_ms": 5.4,
+    "smg_pistol_speed_ms": 5.73,
+    "deadzone_threshold_pct": 27.5,
+    "scoped_op_deadzone_pct": 15.0,
+    "standard_tagging_slow_pct": 72.5
+  },
+  "key_2026_weapons": {
+    "Bandit": {
+      "cost": 600,
+      "mag": 8,
+      "pen": "Medium",
+      "hs_0_10m": 152,
+      "hs_10_30m": 128,
+      "body_0_30m": 39,
+      "notes": "Added 12.00, buffed 13.00; 1-taps Light/Regen <=30m and Heavy <=10m"
+    },
+    "Phantom": {
+      "cost": 2900,
+      "mag": 30,
+      "pen": "Medium",
+      "hs_0_20m": 156,
+      "hs_20m_plus": 140,
+      "body_0_20m": 39,
+      "silenced": true,
+      "protected_bullets": 8,
+      "notes": "9.10 removed 124 HS; 20m 1-tap; 11.08 8 protected spray bullets"
+    },
+    "Vandal": {
+      "cost": 2900,
+      "mag": 25,
+      "pen": "Medium",
+      "hs": 160,
+      "body": 40,
+      "silenced": false,
+      "protected_bullets": 6,
+      "notes": "11.08 6 protected bullets, 0.60s yaw time; 0.25 deg hip FSA"
+    },
+    "Warden": {
+      "cost": 2900,
+      "mag": 18,
+      "pen": "High",
+      "hs": 200,
+      "body": 50,
+      "rps": 7.0,
+      "scope": "2.0x (0.04 deg ADS)",
+      "notes": "Added 13.06, buffed 13.09 & 13.11; 3-body kills 150 EHP in 286ms; weak in close multi-brawls"
+    },
+    "Outlaw": {
+      "cost": 2400,
+      "mag": 2,
+      "pen": "High",
+      "hs": 238,
+      "body": 140,
+      "notes": "1-shot body kills Light/Regen (125 EHP); 13.01 nerfed 2nd-shot follow-up spread/recoil"
+    },
+    "Guardian": {
+      "cost": 2250,
+      "mag": 12,
+      "pen": "High",
+      "hs": 195,
+      "body": 65,
+      "notes": "0.00 deg ADS FSA; 2-body kills Light/Regen in 191ms"
+    },
+    "Operator": {
+      "cost": 4700,
+      "mag": 5,
+      "pen": "High",
+      "hs": 255,
+      "body": 150,
+      "leg": 120,
+      "equip_s": 1.5,
+      "notes": "15% scoped deadzone"
+    }
+  }
+}

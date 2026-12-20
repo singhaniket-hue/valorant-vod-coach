@@ -1,0 +1,22 @@
+{
+  "description": "Calibrated normalized [x1, y1, x2, y2] HUD bounding boxes for @leoplayz2817 16:9 60fps livestream (LIogE6VcqhA). Webcam + Ascendant 2 tracker widget occupy [0.012, 0.365, 0.204, 0.690] without occluding minimap or bottom HUD; Packet Loss & Shooting Error graphs sit at [0.830, 0.196, 0.992, 0.265].",
+  "aspect_ratio": "16:9",
+  "stream_overlays": {
+    "facecam_and_rank_tracker": [0.012, 0.365, 0.204, 0.690],
+    "top_left_net_text": [0.002, 0.001, 0.195, 0.020],
+    "packet_loss_graph": [0.832, 0.196, 0.905, 0.265]
+  },
+  "rois": {
+    "minimap": [0.012, 0.035, 0.195, 0.345],
+    "top_scoreboard_and_clock": [0.380, 0.005, 0.620, 0.082],
+    "top_ally_portraits": [0.210, 0.005, 0.410, 0.080],
+    "top_enemy_portraits": [0.590, 0.005, 0.790, 0.080],
+    "killfeed": [0.750, 0.075, 0.995, 0.195],
+    "hp_and_shield": [0.270, 0.895, 0.385, 0.985],
+    "abilities_bar": [0.385, 0.855, 0.615, 0.990],
+    "ammo_and_weapon": [0.640, 0.740, 0.992, 0.990],
+    "crosshair_center_zoom": [0.380, 0.330, 0.620, 0.670],
+    "shooting_error_graph": [0.912, 0.196, 0.992, 0.265],
+    "center_banner": [0.340, 0.110, 0.660, 0.280]
+  }
+}

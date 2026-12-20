@@ -1,0 +1,25 @@
+{
+  "clip_id": "CLIP_SLAYER_SHOOT_SLOWER",
+  "coach": "Slayerkey",
+  "title": "Shoot slower, kill faster than an Immortal (NO BS)",
+  "source_url": "https://www.youtube.com/watch?v=ho2uPd3gf90",
+  "start_sec": 40.0,
+  "end_sec": 94.0,
+  "duration_sec": 54.0,
+  "local_path": "coach_clips/slayerkey/CLIP_SLAYER_SHOOT_SLOWER.mp4",
+  "clip_type": "concept_explanation",
+  "mistakes": [
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+    "M05_CROSSHAIR_TIGHT_OR_LOW"
+  ],
+  "drills": [
+    "D04_TARGET_CONFIRM_DM",
+    "D06_HEAD_HEIGHT_WIDE_HOLD_DM"
+  ],
+  "tags": [
+    "target_confirmation",
+    "crosshair_placement"
+  ],
+  "transcript_excerpt": "",
+  "verified_ffprobe": true
+}

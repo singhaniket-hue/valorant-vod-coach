@@ -1,0 +1,25 @@
+{
+  "clip_id": "CLIP_WHJ_MOVE_1",
+  "coach": "Woohoojin",
+  "title": "Stop moving like a noob | Movement Mastery pt. 1",
+  "source_url": "https://www.youtube.com/watch?v=nm_n2lvHbsM",
+  "start_sec": 101.0,
+  "end_sec": 135.0,
+  "duration_sec": 34.0,
+  "local_path": "coach_clips/woohoojin/CLIP_WHJ_MOVE_1.mp4",
+  "clip_type": "drill_demo",
+  "mistakes": [
+    "M02_DIAGONAL_OR_WALK_PEEK",
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR"
+  ],
+  "drills": [
+    "D01_DEADZONE_BENCHMARKS"
+  ],
+  "tags": [
+    "deadzone",
+    "movement_mastery",
+    "shooting_error_graph"
+  ],
+  "transcript_excerpt": "Chapter: beginner deadzone drill 1",
+  "verified_ffprobe": true
+}

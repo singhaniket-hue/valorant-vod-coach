@@ -1,0 +1,26 @@
+{
+  "clip_id": "CLIP_WHJ_GOLD_ROUTINE",
+  "coach": "Woohoojin",
+  "title": "I guarantee this routine will get you to gold",
+  "source_url": "https://www.youtube.com/watch?v=JxP2y_q51IE",
+  "start_sec": 176.0,
+  "end_sec": 210.0,
+  "duration_sec": 34.0,
+  "local_path": "coach_clips/woohoojin/CLIP_WHJ_GOLD_ROUTINE.mp4",
+  "clip_type": "drill_demo",
+  "mistakes": [
+    "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+    "M04_INSTA_CROUCH_BEFORE_TAG"
+  ],
+  "drills": [
+    "D01_DEADZONE_BENCHMARKS",
+    "D03_OVERAIM_DRILL"
+  ],
+  "tags": [
+    "deadzone",
+    "overaim",
+    "routine"
+  ],
+  "transcript_excerpt": "Chapter: benchmark 2 overaim",
+  "verified_ffprobe": true
+}
