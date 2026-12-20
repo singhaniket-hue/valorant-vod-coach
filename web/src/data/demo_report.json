@@ -1,0 +1,789 @@
+{
+  "match_meta": {
+    "match_id": "leoplayz_test",
+    "player_label": "Leo Playz (@leoplayz2817 / MR LEO)",
+    "source_url": "https://www.youtube.com/watch?v=LIogE6VcqhA&t=4700s",
+    "map_name": "Corrode",
+    "agent_name": "Astra",
+    "assessed_rank": "Ascendant 2 (Verified Live Tracker: 28 RR, Mumbai Server Competitive)",
+    "rank_lens": "Ascendant_to_Radiant — 300ms Duel Speed, Tempo Macro & Adaptive Counterplay (zasko III + Dopai + OD26)",
+    "rounds_analyzed": 9,
+    "generated_at": "2026-12-20T01:08:00+00:00"
+  },
+  "executive_summary": {
+    "overall_verdict": "Across 9 consecutive second-half Attack rounds on Corrode (Match Rounds 13–21, climbing back from a 3-9 halftime deficit to 9-12), your stationary first-bullet accuracy (54–61% live tracker HS rate) and personal 2026 Patch 13.11 Regen-Shield economy math are genuine Ascendant+ strengths. What keeps costing winnable gun rounds—and ultimately stalls the comeback against a fed enemy Chamber (28 kills)—is a trio of high-elo discipline leaks: (1) firing 1–3 frames before dropping under the 27.5% rifle deadzone when surprised or scaling elevation (producing 1.53 deg and 3.30 deg blue Shooting Error spikes in Rounds 4 and 7), (2) spending 2–8 seconds in vulnerable Astral Form, knife-out rotations, or mid-round TAB checks while teammates take live 4v4 site contact (Rounds 1, 3, 6) or dry-swinging Mid with the Spike on Match Point (Round 9), and (3) holding Cosmic Divide READY across four separate gun rounds (Rounds 4, 7, 8, 9) against a 4,700–5,600 cr enemy Chamber Operator/Headhunter instead of proactively walling off his sightline.",
+    "top_strengths": [
+      "Textbook 2026 Patch 13.11 Personal Economy & Regen Shield Cycling: Optimal Round 2 anti-eco Bulldog (2,050) + Regen Shield (650) + 4 Stars leaving 50 cr, cleanly bonused into Round 3 with 3,700 cr banked, plus an exact 3,550 cr Vandal + Regen Shield floor buy in Round 6 when 3,600 cr could not reach Heavy Armor.",
+      "Lethal Stationary Target Confirmation (54–61% HS Rate): When your feet are planted below the 27.5% deadzone threshold, shot-1 placement converts reliably—highlighted by the Round 1 Ghost 1-tap on Phoenix after pushing Blaze + Curveball (01:02), a Round 2 Bulldog 4K, two Round 3 Bonus Bulldog rifle shreds (300 dmg across Omen and Phoenix), and crisp 160-dmg Vandal headshots in Rounds 4, 5, and 8.",
+      "High-Impact Diagonal Cosmic Divide Execution When Committed (Round 5): Casting Cosmic Divide immediately off barrier drop at 5-11 (05:43) cut Corrode Mid/B-CT defenders in half and converted a broken force into a 6-11 momentum win."
+    ],
+    "top_leaks": [
+      {
+        "mistake_id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+        "title": "Firing Before the 27.5% Rifle Deadzone & Un-Sliced Smoke/Arch Swings (1.53°–3.30° Blue Error Spikes)",
+        "occurrences": 4,
+        "rounds_affected": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "why_it_costs_rounds": "Your live HUD Shooting Error Graph exposes tall blue movement-error bars whenever an enemy appears at an unexpected elevation or close off-angle: 0.48 deg moving Bulldog fire during B plant (R2 @ 02:31), a 1.53 deg blue spike walking up A-Site stairs with waist-low pre-aim into Vyse (R4 @ 04:58, dealing 40 vs 280), a 3.30 deg blue panic flick walking out of your own Mid smoke without slicing close-right Chamber (R7 @ 09:13, 0 vs 159 Headhunter), and a diagonal W+D dry swing into Chamber's 5,600-cr Operator (R8 @ 11:40).",
+        "fix_summary": "Enforce pure perpendicular A/D pie-slicing out of every archway/smoke edge and apply zasko III's 300ms M.A.S.S. sequence (Move -> Aim -> Stop <27.5% -> Confirm -> Shoot). Never click bullet 1 while ascending stairs or pressing W+A/W+D.",
+        "coach_clip_id": "CLIP_ZASKO_WHIFF"
+      },
+      {
+        "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+        "title": "Exposed Astral Form, Extended Knife/TAB Rotations & Dry Spike-Carrier Peeks",
+        "occurrences": 5,
+        "rounds_affected": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "why_it_costs_rounds": "As sole Controller (Astra), dying early or detaching from entry tempo removes all mid-round smokes. You cycled knife/stars inside a live A-Main stack (R1 @ 00:51), dropped into Astral Form twice right in front of A-Main smoke while teammates traded and died (R3 @ 03:38 & 03:53), sprinted knife-out for 8+ seconds and opened full-screen TAB in a doorway while 4 teammates fought on A Site (R6 @ 07:41–07:49), and dry-peeked Mid 8 seconds into 8-12 Match Point carrying the Spike (R9 @ 13:28).",
+        "fix_summary": "Enter Astral Form strictly tucked inside deep cover before the entry pack hits contact, lock your rifle out 1.5s before every uncleared lane, ban mid-round scoreboard checks while enemies remain alive, and never take dry first-contact duels in Mid with the Spike on your back.",
+        "coach_clip_id": "CLIP_KONPEKI_LOW_ELO"
+      },
+      {
+        "mistake_id": "M12_ECONOMY_OR_SHIELD_BLINDNESS",
+        "title": "Holding Cosmic Divide Ready vs. Confirmed Chamber Op & Team Buy/Drop Desync",
+        "occurrences": 4,
+        "rounds_affected": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "why_it_costs_rounds": "While your personal shield math is sharp, macro team-economy and ultimate counter-planning slipped under pressure: in Round 4 (5-10) you banked 1,650 spare credits out of 6,000 while entry Jett entered broke at 2,250 cr, and in Round 5 (5-11) the team split 3 force-buys (Astra/Jett/Reyna at 0–100 cr) vs. 2 saves (Fade/Cypher). Worse, you held Cosmic Divide READY without casting across Round 4 and three consecutive elimination/Match-Point rounds (Rounds 7, 8, 9), allowing a 4,700–5,600 cr Chamber Op/Headhunter and Fade to get free untraded picks.",
+        "fix_summary": "Run a 5-second Buy-Phase TAB audit every round: (1) sync 5-man force vs. 5-man eco and drop broke entry duelists when sitting >=5,500 cr, and (2) whenever enemy Chamber has >=4,700 cr or Tour De Force READY and you hold Cosmic Divide, call an immediate barrier-drop ult wall to delete his Operator lane.",
+        "coach_clip_id": "CLIP_CHAR_THINK_RADIANT"
+      }
+    ],
+    "category_scores": {
+      "aim_hygiene": 6.8,
+      "movement_peeking": 5.4,
+      "positioning_angles": 5.8,
+      "utility_usage": 5.6,
+      "teamplay_macro": 5.5,
+      "economy_decisions": 7.2
+    }
+  },
+  "rounds": [
+    {
+      "round_number": 1,
+      "score_before": "3-9",
+      "side": "Attack",
+      "outcome": "Round Won (4-9)",
+      "buy_audit": {
+        "player_loadout": "Ghost (500 cr) + 3 Astra Stars (2 bought, 300 cr) | 0 cr left",
+        "verdict": "Optimal",
+        "note": "Clean Attack pistol allocation for Astra on Corrode: Ghost gives 105-dmg 0–30m 1-tap lethality against unarmored defenders while 3 stars provide A-Site smoke + Gravity Well execute pressure."
+      },
+      "round_summary": "Match Round 13 (Attack Pistol). Five-man A-Main hit breaks onto A Site through Phoenix utility; Leo converts a sharp Ghost headshot + Gravity Well on Phoenix for the opening 5v4, then overheats into CT/Heaven arches against Chamber's Ghost before Jett and Fade close out the 4-9 pistol win.",
+      "what_was_good": [
+        "Scaled aggressively through enemy Phoenix's Blaze wall alongside Reyna instead of stalling in A-Main choke (01:00–01:02).",
+        "Dropped Gravity Well under Phoenix on A Site and confirmed a stationary Ghost headshot (105 dmg, pure orange Shooting Error bar, zero blue movement error at 01:02.5)."
+      ],
+      "moments": [
+        {
+          "moment_id": "R01_M01",
+          "timestamp_sec": 51.0,
+          "polarity": "mistake",
+          "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+          "category": "Movement & Timing",
+          "headline": "Cycling Knife & Stars Single-File in Live A-Main Archway",
+          "what_happened": "At 00:49.5–00:51.7 (3–5 seconds after barriers dropped), while stacked nose-to-back behind Reyna and Jett approaching the un-smoked Corrode A-Main archway, you toggled between your Kuronami Melee knife, Ghost, and star placement directly in the live choke sightline.",
+          "why_it_mattered": "Ghost equip lockout is 0.75s and single-file nose-to-back stacking creates a multi-kill collateral lane if Chamber or Phoenix jiggle-fires the A-Main arch on barrier timing.",
+          "better_choice": "Pre-place your default A-Site stars before 00:46 barrier drop, lock your Ghost in hand by 00:48, and offset 3–4m laterally onto the left or right A-Main wall.",
+          "high_elo_approach": "Radiant Controllers finish initial star placement during the final 3 seconds of Buy Phase so their gun is up 100% of the approach, trailing the entry pack in an offset buddy-chain ready to instant-trade.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_01/r01_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_01/r01_e01_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r01_m01_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_01/r01_e01_keyframe.jpg",
+            "timestamp_sec": 51.0,
+            "actual_point": [
+              0.47,
+              0.56
+            ],
+            "label_actual": "Knife cycling stacked directly behind Reyna/Jett",
+            "expected_point": [
+              0.33,
+              0.5
+            ],
+            "label_expected": "Lateral offset + Ghost locked at 188cm arch head level",
+            "boxes": [
+              {
+                "rect": [
+                  0.4,
+                  0.44,
+                  0.56,
+                  0.68
+                ],
+                "color": "red",
+                "label": "Collat stack in live choke"
+              }
+            ],
+            "caption": "Finish star prep before barrier drop and hold Ghost at head height from a lateral trade offset—never cycle melee in a live A-Main stack."
+          },
+          "coach_clip_id": "CLIP_KONPEKI_LOW_ELO"
+        },
+        {
+          "moment_id": "R01_M02",
+          "timestamp_sec": 62.0,
+          "polarity": "good_play",
+          "category": "Aim & Teamplay",
+          "headline": "Decisive Scaling Through Blaze Wall + Stationary Ghost 1-Tap on Phoenix",
+          "what_happened": "At 01:00–01:02.5, when Phoenix threw Blaze + Curveball across A-Main exit, you pushed through with Reyna, dropped Gravity Well (C) onto Phoenix's feet on site, waited out the flash fade, planted your feet, and landed a clean 105-dmg Ghost headshot.",
+          "why_it_mattered": "Refusing to stall behind Phoenix's fire wall prevented defenders from pinching A-Main and secured the critical 5v4 pistol entry pick with zero blue movement error.",
+          "better_choice": "Immediately after securing the 5v4 Phoenix kill with Spike on site, tuck behind A-Site pillar cover rather than chasing deeper into CT/Heaven where Chamber's Ghost traded you at 01:10.",
+          "high_elo_approach": "Convert the aggressive entry trade to crack the site, then immediately flip the switch to numbers-up discipline (5v4 = group for plant + crossfire, deny Chamber isolated 1v1 Ghost duels).",
+          "player_clip_path": "work/leoplayz_test/rounds/round_01/r01_e02_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_01/r01_e02_slowmo.mp4",
+          "coach_clip_id": "CLIP_DOPAI_208ACS"
+        }
+      ]
+    },
+    {
+      "round_number": 2,
+      "score_before": "4-9",
+      "side": "Attack",
+      "outcome": "Round Won (5-9)",
+      "buy_audit": {
+        "player_loadout": "Bulldog (2,050 cr) + Regen Shield (650 cr) + Full 4 Stars | 50 cr left",
+        "verdict": "Optimal",
+        "note": "Textbook 2026 Patch 13.11 Round 2 anti-eco buy: Regen Shield (125 instant / 175 total round EHP) absorbs pistol chip at 100% without health decay and carries free into Round 3 Bonus alongside the Bulldog."
+      },
+      "round_summary": "Match Round 14 (Round 2 Anti-Eco). Fast 5-man B-Main execute layered with Viper wall and twin deep Astra Nebulas overwhelms the eco defense; Leo picks up a 4-kill Bulldog round while surviving with full Regen Shield for Round 3 Bonus.",
+      "what_was_good": [
+        "Placed two clean, flush Astra Nebulas cutting B Rafters/Heaven and B CT before scaling onto B Site with Bulldog ready (02:18).",
+        "Closed out a 4-kill anti-eco round (4x 115+ dmg kills on Chamber, Omen, Vyse, and Fade) while preserving Bulldog + 25 Regen Shield into Round 3 Bonus."
+      ],
+      "moments": [
+        {
+          "moment_id": "R02_M01",
+          "timestamp_sec": 138.0,
+          "polarity": "good_play",
+          "category": "Utility & Scaling",
+          "headline": "Flush Twin B-Site Astra Smokes & Rifle-Ready Entry Scaling",
+          "what_happened": "At 02:16–02:18.7, your pre-placed B-Heaven and B-CT Nebulas bloomed flush with the back-site choke right as Viper's wall went up, and you cleared past the B-Main brick pillar with Bulldog shouldered at head height.",
+          "why_it_mattered": "Flush back-site smokes gave eco defenders zero pocket to pop out with Classics/Sheriffs and let your team plant B uncontested.",
+          "better_choice": "Keep the exact same pre-placed smoke timing on full-buy executes so you never have to enter Astral Form mid-choke.",
+          "high_elo_approach": "High-elo Astra players synchronize dual site smokes with Initiator/Viper wall activation so all 5 attackers flood site with guns up simultaneously.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_02/r02_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_02/r02_e01_slowmo.mp4",
+          "coach_clip_id": "CLIP_WHJ_DEFAULT"
+        },
+        {
+          "moment_id": "R02_M02",
+          "timestamp_sec": 153.0,
+          "polarity": "mistake",
+          "mistake_id": "M05_CROSSHAIR_TIGHT_OR_LOW",
+          "category": "Aim & Crosshair",
+          "headline": "0.48° Moving Bulldog Shots During Plant + ADS Resting Inside Solid Brick Wall",
+          "what_happened": "At 02:31.0 (while ALLY PLANTING was channeling on B), you fired moving Bulldog shots producing a 0.48 deg blue Shooting Error bar and immediately reloaded in the open; then at 02:32.7–02:33.7 you held 1.25x ADS with your reticle resting 40cm inside the solid tan brick wall instead of outside the B-CT corner edge.",
+          "why_it_mattered": "Reloading exposed during a teammate's 4.0s plant leaves the planter unprotected against a fast eco flood, and resting an ADS reticle inside solid masonry adds an extra micro-flick delay if a defender swings.",
+          "better_choice": "Hold hipfire or 1.25x burst strictly 1 player-width outside the B-CT corner seam at 188cm head height until the 4.0s Spike plant finishes, and reload only behind the B pillar.",
+          "high_elo_approach": "Cover the planter first with stationary pre-aim 1–1.5 widths off the choke edge; only tap reload behind hard cover with >=18 bullets or zero live angles.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_02/r02_e02_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_02/r02_e02_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r02_m02_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_02/r02_e02_keyframe.jpg",
+            "timestamp_sec": 153.0,
+            "actual_point": [
+              0.5,
+              0.5
+            ],
+            "label_actual": "1.25x ADS reticle buried inside solid brick wall",
+            "expected_point": [
+              0.43,
+              0.48
+            ],
+            "label_expected": "Hold 1 player-width off corner edge at 188cm head level",
+            "boxes": [
+              {
+                "rect": [
+                  0.91,
+                  0.19,
+                  0.99,
+                  0.27
+                ],
+                "color": "amber",
+                "label": "0.48 deg blue move-error spike"
+              }
+            ],
+            "caption": "Anchor ADS burst pre-aim 1 player-width outside the corner seam rather than inside solid wall geometry while covering the planter."
+          },
+          "coach_clip_id": "CLIP_CHAR_CROSSHAIR"
+        }
+      ]
+    },
+    {
+      "round_number": 3,
+      "score_before": "5-9",
+      "side": "Attack",
+      "outcome": "Round Lost (5-10)",
+      "buy_audit": {
+        "player_loadout": "Carried Bulldog + 25 Regen Shield + Full 4 Stars | 3,700 cr banked",
+        "verdict": "Optimal",
+        "note": "Disciplined Round 3 Bonus retention: banking 3,700 cr guarantees a 6,000 cr Round 4 ceiling while forcing defenders to fight a 3-round-burst rifle. (Note: teammate Jett broke team sync by upgrading to a Vandal down to 150 cr.)"
+      },
+      "round_summary": "Match Round 15 (Round 3 Bonus). Defenders drop smoke + molly at A-Main arch, stalling all 5 attackers for 18 seconds while Leo enters Astral Form twice inside the choke; despite losing the round 5-10, Leo shreds two full-buy defender rifles (Omen & Phoenix) in the 2v4 aftermath.",
+      "what_was_good": [
+        "Extracted elite Round 3 Bonus economic damage in the closing 2v4 (03:54–04:00), eliminating both Omen (150 dmg) and Phoenix (150 dmg) with the carried Bulldog to destroy ~7,800 cr of defender equipment."
+      ],
+      "moments": [
+        {
+          "moment_id": "R03_M01",
+          "timestamp_sec": 218.0,
+          "polarity": "mistake",
+          "mistake_id": "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+          "category": "Macro & Utility",
+          "headline": "5-Man 18-Second A-Main Smoke Stall + Self-Smoking Choke",
+          "what_happened": "At 03:36–03:38.7, when enemy Omen smoked and mollied A-Main arch, you entered Astral Form standing right in front of the smoke and placed your own Nebula inside the same choke, keeping all 5 attackers bottled in A-Main from 1:35 down to 1:17.",
+          "why_it_mattered": "Stalling 5 players in a narrow choke for 18 seconds lets defenders complete rotations from B and sandwich A-Main with utility.",
+          "better_choice": "Never double-smoke your own entry choke; either coordinate Fade Prowler + Reyna Leer to burst through after the molly fades, or pivot immediately toward Mid/B while defenders over-rotate to A.",
+          "high_elo_approach": "On Bonus rounds against full defender rifles, avoid slow static 5-man choke stalls—either hit fast off barrier drop before utility layers settle, or spread a Mid default to punish aggressive defender pushes.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_03/r03_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_03/r03_e01_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r03_m01_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_03/r03_e01_keyframe.jpg",
+            "timestamp_sec": 218.0,
+            "actual_point": [
+              0.51,
+              0.5
+            ],
+            "label_actual": "Standing in choke staring at stacked A-Main smokes",
+            "expected_point": [
+              0.22,
+              0.54
+            ],
+            "label_expected": "Tuck left cover for Astral OR call instant Mid pivot",
+            "boxes": [
+              {
+                "rect": [
+                  0.01,
+                  0.035,
+                  0.2,
+                  0.345
+                ],
+                "color": "red",
+                "label": "5 attackers stalled in A-Main 18s"
+              }
+            ],
+            "caption": "Do not layer your own Nebula onto a defensive choke smoke or sit 5-stacked in A-Main for 18s while defenders rotate."
+          },
+          "coach_clip_id": "CLIP_WHJ_DEFAULT"
+        },
+        {
+          "moment_id": "R03_M02",
+          "timestamp_sec": 233.0,
+          "polarity": "mistake",
+          "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+          "category": "Timing & Teamplay",
+          "headline": "Re-Entering Astral Form Mid-Trade While Teammates Brawl at Choke",
+          "what_happened": "At 03:51.2–03:52.7, right as Chamber killed Reyna and Jett traded Chamber in A-Main (4v4), you dropped back into Astral Form for 1.5s; during your exit equip animation, Vyse killed Fade (03:53.0) without your gun available to refrag.",
+          "why_it_mattered": "Entering Astral Form during active killfeed contact removes a rifle from the trade chain for ~2.5 seconds (cast + exit + weapon ready), turning a winnable 4v4 brawl into a 2v4.",
+          "better_choice": "Keep your Bulldog up once first contact breaks out in A-Main and trigger existing stars via F/E/Q/C directly from first-person POV instead of opening full Astral Form.",
+          "high_elo_approach": "Pre-stage stars before contact so mid-fight utility (Nebula/Gravity Well/Nova Pulse) is activated instantaneously via world-view keybinds with minimal downtime.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_03/r03_e02_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_03/r03_e02_slowmo.mp4",
+          "coach_clip_id": "CLIP_OD26_GAMESENSE"
+        }
+      ]
+    },
+    {
+      "round_number": 4,
+      "score_before": "5-10",
+      "side": "Attack",
+      "outcome": "Round Lost (5-11)",
+      "buy_audit": {
+        "player_loadout": "Vandal (2,900 cr) + Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 1,650 cr left",
+        "verdict": "Suboptimal",
+        "note": "Personal rifle+Heavy buy is fine against Chamber's 4,700 cr / Tour De Force, but TAB at 04:08 showed entry Jett broke at 2,250 cr while you started with 6,000 cr (1,650 unspent) and Reyna had 4,800 cr—team failed to coordinate a rifle drop for Jett."
+      },
+      "round_summary": "Match Round 16 (First Full Gun Round). Leo holds Cosmic Divide READY despite enemy Chamber having Operator/Tour De Force; Chamber snipes entry Jett on A, Leo trades Phoenix with a 160-dmg Vandal headshot, then walks up A stairs with low pre-aim and dies in a 1.53 deg moving spray to Vyse (5-11).",
+      "what_was_good": [
+        "Crisp stationary 160-dmg Vandal headshot onto Phoenix at 04:56.0 to equalize the round at 4v4 after Jett fell to Chamber."
+      ],
+      "moments": [
+        {
+          "moment_id": "R04_M01",
+          "timestamp_sec": 279.0,
+          "polarity": "missed_opportunity",
+          "mistake_id": "M12_ECONOMY_OR_SHIELD_BLINDNESS",
+          "category": "Utility & Macro",
+          "headline": "Holding Cosmic Divide READY Into Confirmed 4,700-cr Chamber Sniper on A",
+          "what_happened": "At 04:37–04:39, with TAB confirming enemy Chamber had 4,700 credits + Tour De Force READY at 5-10, you placed two standard stars on A and pocketed Cosmic Divide (7/7 READY); 17 seconds later Chamber sniped entry Jett on A.",
+          "why_it_mattered": "Chamber Operator/Tour De Force thrives on multi-elevation A-Site sightlines that two round smokes cannot fully seal; holding a 7-point Controller ult at a 5-10 deficit surrenders free first-pick value to their 24-kill carry.",
+          "better_choice": "Cast Cosmic Divide immediately on the A execute to slice off Heaven/CT sniper lanes so your team plants 5v5 without giving Chamber an Op line.",
+          "high_elo_approach": "Radiant Controllers treat TAB ultimate + economy tracking as an automatic trigger: enemy Chamber >=4,700 cr or Tour De Force READY = immediate Cosmic Divide wall on the target site.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_04/r04_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_04/r04_e01_slowmo.mp4",
+          "coach_clip_id": "CLIP_CHAR_THINK_RADIANT"
+        },
+        {
+          "moment_id": "R04_M02",
+          "timestamp_sec": 298.0,
+          "polarity": "mistake",
+          "mistake_id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+          "category": "Aim & Movement",
+          "headline": "Waist-Low Stair Pre-Aim + 1.53° Blue Movement-Error Spray vs. Vyse",
+          "what_happened": "At 04:56.7–04:57.7, after killing Phoenix, you walked forward up the A-Site stone steps with your crosshair dropped at stair-floor height (y=0.50 vs. upper platform head level y=0.39). When Vyse peeked the top step, you fired while still moving—triggering a massive 1.53 deg blue bar on your Shooting Error Graph (40 dmg body tag vs. Vyse's 280 dmg Vandal kill).",
+          "why_it_mattered": "Combining low vertical pre-aim on stairs with shooting above the 27.5% deadzone destroyed first-bullet accuracy (0.25 deg stationary FSA blown out to 1.53 deg!), leaving Fade and Cypher to get swept 1-by-1 by Vyse.",
+          "better_choice": "Elevate your reticle to 188cm above the top stair tread BEFORE stepping up, slice the upper ledge purely with A/D, and come to a complete stop (<27.5% speed) before firing a 2-bullet head burst.",
+          "high_elo_approach": "Whenever clearing upward elevation (stairs/ramps), pre-elevate crosshair to the upper horizon + head height and step laterally so any duel starts on head level with zero vertical flick or W-key movement error.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_04/r04_e02_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_04/r04_e02_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r04_m02_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_04/r04_e02_keyframe.jpg",
+            "timestamp_sec": 297.75,
+            "actual_point": [
+              0.54,
+              0.65
+            ],
+            "label_actual": "Low stair reticle + firing while moving (1.53 deg blue error)",
+            "expected_point": [
+              0.514,
+              0.485
+            ],
+            "label_expected": "Stop <27.5% velocity + pre-aim Vyse 188cm head level",
+            "boxes": [
+              {
+                "rect": [
+                  0.91,
+                  0.19,
+                  0.99,
+                  0.27
+                ],
+                "color": "red",
+                "label": "1.53 deg Blue Move Error!"
+              }
+            ],
+            "sightlines": [
+              {
+                "line": [
+                  0.36,
+                  0.485,
+                  0.64,
+                  0.485
+                ],
+                "color": "cyan",
+                "label": "Upper platform head line"
+              }
+            ],
+            "caption": "Pre-elevate crosshair for stair height and halt completely below 27.5% velocity before clicking shot 1 (avoiding 1.53 deg blue movement spread)."
+          },
+          "coach_clip_id": "CLIP_WHJ_MOVE_1"
+        }
+      ]
+    },
+    {
+      "round_number": 5,
+      "score_before": "5-11",
+      "side": "Attack",
+      "outcome": "Round Won (6-11)",
+      "buy_audit": {
+        "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars (Cosmic Divide READY) | 100 cr left",
+        "verdict": "Suboptimal",
+        "note": "Severe 3-Force / 2-Eco team split at 5-11: Astra (100 left), Jett (0 left), and Reyna (100 left) forced to zero while Fade (Classic, 1,250 cr, Nightfall READY) and Cypher (Sheriff, 2,650 cr) saved. Call one unified 5-man ult force or one unified 5-man save."
+      },
+      "round_summary": "Match Round 17 (Desynced 5-11 Force). Despite a fractured 3-gun / 2-pistol buy, Leo casts a decisive diagonal Cosmic Divide across Mid/B-CT right off barrier drop and trades a 160-dmg Vandal headshot onto Omen (+40 tag on Fade), allowing Jett and Cypher to secure the B post-plant for 6-11.",
+      "what_was_good": [
+        "Decisive barrier-drop Cosmic Divide (05:42.5) bisecting Corrode Mid/B-CT to neutralize the enemy's 5,000+ credit rifle advantage.",
+        "Converted a 160-dmg Vandal headshot onto enemy Controller Omen plus 40 chip onto Fade during the Mid-to-B split before getting traded, setting up a winning 2v2 post-plant."
+      ],
+      "moments": [
+        {
+          "moment_id": "R05_M01",
+          "timestamp_sec": 343.0,
+          "polarity": "good_play",
+          "category": "Utility & Macro",
+          "headline": "Game-Saving Barrier-Drop Cosmic Divide Slicing Mid-to-B Split",
+          "what_happened": "At 05:42.0–05:43.7, immediately as barriers dropped at 5-11, you cast Cosmic Divide diagonally across Mid and B-CT, blocking defender crossfires and audio so your half-buy squad could crunch B Site safely.",
+          "why_it_mattered": "That single ultimate erased the defenders' weapon superiority across half the map and prevented the enemy from hitting 12 Match Point.",
+          "better_choice": "Pair this exact ult call in Buy Phase with a verbal 'All 5 force with Cosmic Divide + Fade Nightfall' comm so Fade and Cypher aren't left holding pistols.",
+          "high_elo_approach": "When investing a 7-point Controller ultimate at 5-11, synchronize team economy and layer Initiator ult (Fade Nightfall was also READY) for a guaranteed round conversion.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_05/r05_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_05/r05_e01_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r05_m01_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_05/r05_e01_keyframe.jpg",
+            "timestamp_sec": 342.75,
+            "expected_point": [
+              0.58,
+              0.45
+            ],
+            "label_expected": "Diagonal Cosmic Divide isolates Mid-to-B lane",
+            "boxes": [
+              {
+                "rect": [
+                  0.01,
+                  0.035,
+                  0.2,
+                  0.345
+                ],
+                "color": "green",
+                "label": "Clean Mid/B split behind wall"
+              }
+            ],
+            "caption": "High-impact Cosmic Divide placement off barrier drop—replicate this proactive ult commitment whenever Chamber has an Op."
+          },
+          "coach_clip_id": "CLIP_WORTHY_COMMS"
+        }
+      ]
+    },
+    {
+      "round_number": 6,
+      "score_before": "6-11",
+      "side": "Attack",
+      "outcome": "Round Won (7-11)",
+      "buy_audit": {
+        "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars | 50 cr left",
+        "verdict": "Optimal",
+        "note": "Exact 2026 Patch 13.11 3,550-cr Rifle+Regen threshold mastery: entering Buy Phase with 3,600 total credits (300 cr short of Heavy Armor's 3,900 floor), selecting Regen Shield (650 cr) preserved full Vandal + 4-star utility."
+      },
+      "round_summary": "Match Round 18. Smart opening star conditioning on A sets up a mid-round A hit, but Leo detaches in Mid/B-Link running knife-out for over 8 seconds—and opens full-screen TAB in a live doorway—while all four teammates brawl 4v4 on A Site (Cypher clutches out 7-11).",
+      "what_was_good": [
+        "Sharp 3,550-cr Vandal + Regen Shield threshold buy at 3,600 total credits without sacrificing a single Astra star.",
+        "Good early-round star conditioning on A from safe spawn cover (07:24–07:26) before drawing Vandal."
+      ],
+      "moments": [
+        {
+          "moment_id": "R06_M01",
+          "timestamp_sec": 461.0,
+          "polarity": "mistake",
+          "mistake_id": "M06_CAUGHT_WITH_UTIL_OR_KNIFE",
+          "category": "Movement & Positioning",
+          "headline": "Pulling Knife Out Exposed Past Uncleared Mid Archway",
+          "what_happened": "At 07:40.7 (1:23 remaining), while crossing Mid toward connector, you switched from Vandal to your Kuronami Melee while directly exposed to the un-smoked Mid archway sightline with your reticle aimed waist-high at a crate.",
+          "why_it_mattered": "At 6.75 m/s melee vs. 5.40 m/s rifle speed, running 5m across an open Mid gap saves <0.2s while incurring a lethal 1.0s Vandal re-equip penalty if Chamber or Omen lurks Mid.",
+          "better_choice": "Keep Vandal shouldered at head height while crossing every open Mid sightline; only pull knife once completely enclosed behind spawn/link stone walls with teammate vision cones ahead.",
+          "high_elo_approach": "Radiant players treat every un-smoked Mid gap as a live duel until a teammate's vision cone actively holds it—never trading 1.0s of gun readiness for 0.18s of movement speed.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_06/r06_e02_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_06/r06_e02_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r06_m01_annotated.png",
+          "annotation_spec": {
+            "source_image": "work/leoplayz_test/rounds/round_06/r06_e02_keyframe.jpg",
+            "timestamp_sec": 460.75,
+            "actual_point": [
+              0.5,
+              0.54
+            ],
+            "label_actual": "Pulling melee out in front of open Mid doorway",
+            "expected_point": [
+              0.49,
+              0.5
+            ],
+            "label_expected": "Keep Vandal locked on doorway head level until past cover",
+            "boxes": [
+              {
+                "rect": [
+                  0.45,
+                  0.44,
+                  0.53,
+                  0.62
+                ],
+                "color": "red",
+                "label": "Uncovered Mid doorway sightline"
+              }
+            ],
+            "caption": "Never pull out melee while crossing an un-smoked Mid doorway—the 1.0s Vandal equip delay is fatal against any proactive defender peek."
+          },
+          "coach_clip_id": "CLIP_KONPEKI_LOW_ELO"
+        },
+        {
+          "moment_id": "R06_M02",
+          "timestamp_sec": 469.0,
+          "polarity": "mistake",
+          "mistake_id": "M10_POOR_TRADE_SPACING_OR_STAGGER",
+          "category": "Teamplay & Awareness",
+          "headline": "8-Second Knife Rotate + Full-Screen TAB Open During Live Site Fight",
+          "what_happened": "From 07:41 through 07:49.7, as Reyna, Cypher, Fade, and Jett traded kills in a chaotic 4v4 on A Site, you sprinted through B-Link/Mid 18m away with your knife out for 8+ straight seconds and opened the full-screen TAB scoreboard at 07:49.5 while enemy Vyse was still alive in a 3v1.",
+          "why_it_mattered": "Arriving 8 seconds late removes your rifle from the site trade chain (forcing Cypher to multikill to bail out the round), and covering your screen with TAB while running knife-out in a live 3v1 gifts lurkers free untraded picks.",
+          "better_choice": "Match your team's A-hit tempo within 3–5m behind the second entry so your rifle participates in the site take, and strictly forbid pressing TAB until the post-round banner appears.",
+          "high_elo_approach": "If lurking/conditioning Mid, hold a rifle cut-off angle that punishes B-to-A defender rotations; if rotating to join the execute, arrive synchronized before the entry Duelist commits.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_06/r06_e03_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_06/r06_e03_slowmo.mp4",
+          "coach_clip_id": "CLIP_DOPAI_208ACS"
+        }
+      ]
+    },
+    {
+      "round_number": 7,
+      "score_before": "7-11",
+      "side": "Attack",
+      "outcome": "Round Lost (7-12)",
+      "buy_audit": {
+        "player_loadout": "Carried Vandal + Upgraded Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 2,250 cr left",
+        "verdict": "Optimal",
+        "note": "Clean full buy with Heavy Armor (150 EHP) against rich rifle/Headhunter defense while preserving a 4,150 cr Min Next Round buffer."
+      },
+      "round_summary": "Match Round 19. Leo dry-walks out the side of enemy Omen's early A-Main smoke without clearing utility, then pushes solo out of his own dissipating Mid/Link smoke without slicing the close-right corner—dying in a 3.30 deg moving panic flick to Chamber's Headhunter (159 HS) with Cosmic Divide still unused as defenders reach 7-12 Match Point.",
+      "what_was_good": [
+        "Upgraded to Heavy Armor (150 EHP) with 2,250 cr banked so the entire team maintained Round 20 full-buy economy even after losing Round 19."
+      ],
+      "moments": [
+        {
+          "moment_id": "R07_M01",
+          "timestamp_sec": 526.0,
+          "polarity": "mistake",
+          "mistake_id": "M07_SMOKE_STALL_OR_CHOKE_BAIT",
+          "category": "Positioning & Utility",
+          "headline": "Ignoring Enemy Haunt Eye + Dry-Stepping Out of Enemy Omen Smoke",
+          "what_happened": "At 08:44.0–08:46.7, enemy Fade threw a Haunt eye into A-Main arch followed by Omen's smoke; instead of shooting the 1-HP eye immediately, you backed into the smoke and then dry-walked out its right edge (08:46.5) with zero flash or teammate spacing.",
+          "why_it_mattered": "Emerging dry from an enemy smoke gives defenders a massive visibility timing advantage—your gun barrel and shoulder render outside the gray smoke veil ~200ms before your own screen clears.",
+          "better_choice": "Snap 1 Vandal bullet onto the Fade Haunt eye before it lands (08:44.2), hold behind hard arch cover until Omen's 15s smoke fades, or ask Reyna/Fade for utility before crossing.",
+          "high_elo_approach": "Destroy recon eyes immediately on flight arc so defenders gain zero count info, and never dry-push through an enemy smoke perimeter without blinding the holder.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_07/r07_setup_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_07/r07_setup_slowmo.mp4",
+          "coach_clip_id": "CLIP_SLAYER_SHOOT_SLOWER"
+        },
+        {
+          "moment_id": "R07_M02",
+          "timestamp_sec": 552.8,
+          "polarity": "mistake",
+          "mistake_id": "M03_RUSHED_SHOT_OR_MOVE_ERROR",
+          "category": "Movement & Peeking",
+          "headline": "Solo Smoke Exit Without Slicing Close-Right + 3.30° Moving Panic Shot vs. Chamber",
+          "what_happened": "At 09:10.8–09:12.3 (1:06 remaining, 5v5, Cosmic Divide READY), you walked solo out of your fading Mid/Link Nebula staring straight ahead into deep CT while ignoring the 90-degree close-right pocket. Chamber was tucked close-right, forcing a moving panic flick that spiked a 3.30 deg blue bar on your Shooting Error Graph as Chamber 1-tapped you with Headhunter (159 HS, 0 dmg dealt).",
+          "why_it_mattered": "Giving enemy top-frag Chamber a free untraded 5v4 first pick while dying with Cosmic Divide + 3 stars unused handed the defense 7-12 Match Point.",
+          "better_choice": "Never lurk solo through your own Mid smoke as sole Controller with Cosmic Divide READY; if clearing that archway, slice the pie with pure A-key steps starting from the close-right 90-degree pocket outward.",
+          "high_elo_approach": "Radiant players clear unknown archways radially from closest threat to deepest ('slicing the pie' with perpendicular A/D bursts), and an Astra holding 7/7 ult stays alive behind her entry pack to drop Cosmic Divide on site.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_07/r07_duel_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_07/r07_duel_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r07_m02_annotated.png",
+          "annotation_spec": {
+            "timestamp_sec": 552.05,
+            "actual_point": [
+              0.408,
+              0.518
+            ],
+            "label_actual": "Moving shot 1 misses wide left (3.30 deg blue spike)",
+            "expected_point": [
+              0.508,
+              0.542
+            ],
+            "label_expected": "Slice & stop <27.5% on Chamber head",
+            "boxes": [
+              {
+                "rect": [
+                  0.485,
+                  0.515,
+                  0.538,
+                  0.785
+                ],
+                "color": "red",
+                "label": "Chamber Headhunter 159 HS"
+              }
+            ],
+            "caption": "Slice close-right 90-degree pockets first before exposing to deep CT—never dry-walk solo out of smoke with Cosmic Divide READY."
+          },
+          "coach_clip_id": "CLIP_PEEK_CLEAR_PT2"
+        }
+      ]
+    },
+    {
+      "round_number": 8,
+      "score_before": "7-12",
+      "side": "Attack",
+      "outcome": "Round Won (8-12)",
+      "buy_audit": {
+        "player_loadout": "Vandal (2,900 cr) + Heavy Armor (1,000 cr) + Full 4 Stars (Cosmic Divide READY) | 250 cr left",
+        "verdict": "Optimal",
+        "note": "100% synced 5-rifle + Heavy Armor Match-Point full buy across the entire team (all 5 attackers spent down to 50–250 cr). TAB explicitly showed enemy Chamber at 5,600 cr (Operator money!)."
+      },
+      "round_summary": "Match Round 20 (First Match Point Saved, 7-12 -> 8-12). Leo secures a crisp 160-dmg Vandal headshot on Fade and smartly survives Vyse's Steel Garden primary-weapon jam behind Mid cover, but immediately dry-swings wide into Chamber's confirmed 5,600-cr Operator (150 body death) while STILL holding Cosmic Divide READY + 4 stars; Jett and Fade clutch the B post-plant to survive 8-12.",
+      "what_was_good": [
+        "Secured an early 160-dmg Vandal headshot pick onto enemy Fade (DS ク) in Mid.",
+        "Calm survival discipline during enemy Vyse's Steel Garden ultimate (11:36–11:38): immediately tucked behind the stone arch pillar with Classic out until the primary-jam debuff expired."
+      ],
+      "moments": [
+        {
+          "moment_id": "R08_M01",
+          "timestamp_sec": 698.0,
+          "polarity": "good_play",
+          "category": "Positioning & Discipline",
+          "headline": "Composed Cover Discipline Waiting Out Vyse Steel Garden Primary Jam",
+          "what_happened": "At 11:36.0–11:38.0, when enemy Vyse cast Steel Garden jamming your Vandal in Mid (4v4), you immediately drew your Classic, tucked tight behind the right stone pillar avoiding wide exposure, and re-equipped your Vandal the instant the jam cleared.",
+          "why_it_mattered": "Refusing to ego-fight rifles with a jammed primary against a Vyse ultimate push preserved your life and kept the round even at 4v4.",
+          "better_choice": "Right after re-equipping Vandal behind that pillar at 11:38.0, spend 1 of your 4 unused stars or Cosmic Divide to smoke off deep Mid before re-peeking!",
+          "high_elo_approach": "Survive the ultimate debuff behind hard cover, then immediately reset the angle with Controller utility before taking the follow-up rifle peek.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_08/r08_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_08/r08_e01_slowmo.mp4",
+          "coach_clip_id": "CLIP_WORTHY_OFF_ANGLES"
+        },
+        {
+          "moment_id": "R08_M02",
+          "timestamp_sec": 699.8,
+          "polarity": "mistake",
+          "mistake_id": "M02_DIAGONAL_OR_WALK_PEEK",
+          "category": "Movement & Utility",
+          "headline": "Dry Diagonal Swing Into Confirmed 5,600-cr Chamber Operator With 4 Stars + Ult Unused",
+          "what_happened": "At 11:38.5–11:39.5, 1.5s after surviving Steel Garden on 7-12 Match Point—with Cosmic Divide READY and all 4 Astra stars still in your HUD—you diagonally swung wide out of the left Mid arch directly into Chamber's posted Operator (150 body shot kill).",
+          "why_it_mattered": "TAB at 10:56 showed Chamber sitting on 5,600 credits (guaranteed Operator). Dry-swinging the longest Mid lane on Match Point with 4 unused smokes + Cosmic Divide nearly ended the entire match at 7-13.",
+          "better_choice": "Drop one Nebula smoke onto deep Mid arch (or cast Cosmic Divide to lock out Chamber's Op completely) and scale with Jett/Fade toward B.",
+          "high_elo_approach": "Against a confirmed Operator on Match Point, dry 5.40 m/s rifle swings are strictly banned—smoke the Op line, jump-spot if probing info, or wall it off with Cosmic Divide.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_08/r08_duel_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_08/r08_duel_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r08_m02_annotated.png",
+          "annotation_spec": {
+            "timestamp_sec": 699.1,
+            "actual_point": [
+              0.5,
+              0.5
+            ],
+            "label_actual": "Dry diagonal swing into 5,600-cr Chamber Operator",
+            "expected_point": [
+              0.38,
+              0.49
+            ],
+            "label_expected": "Stay behind arch & smoke deep Mid / Cosmic Divide first!",
+            "boxes": [
+              {
+                "rect": [
+                  0.39,
+                  0.83,
+                  0.61,
+                  0.9
+                ],
+                "color": "red",
+                "label": "4 Stars + Cosmic Divide unused on Match Point!"
+              }
+            ],
+            "caption": "Never dry-peek a confirmed 5,600-cr Chamber Operator in Mid while holding 4 unused Astra stars and Cosmic Divide on Match Point."
+          },
+          "coach_clip_id": "CLIP_KONPEKI_COUNTERSTRAFE"
+        }
+      ]
+    },
+    {
+      "round_number": 9,
+      "score_before": "8-12",
+      "side": "Attack",
+      "outcome": "Round Won (9-12)",
+      "buy_audit": {
+        "player_loadout": "Vandal (2,900 cr) + Regen Shield (650 cr) + Full 4 Stars (Cosmic Divide READY) | 50 cr left",
+        "verdict": "Optimal",
+        "note": "Exact 3,550-cr Vandal + Regen Shield full buy on Match Point leaving 50 cr (3,600 total budget could not afford Heavy Armor). All 5 attackers entered armed with Vandals + armor + 3 ultimates READY (Astra, Jett, Reyna)."
+      },
+      "round_summary": "Match Round 21 (Second Match Point Saved, 8-12 -> 9-12). Seven seconds into the round—right after Vyse picks off Reyna—Leo dry-swings the Mid archway carrying the Spike on his back with Cosmic Divide READY and all 4 stars unused, getting 1-tapped by enemy Fade (159 Phantom HS) before Cypher, Fade, and Jett pull off a heroic 3v5 comeback to 9-12.",
+      "what_was_good": [
+        "Clean 3,550-cr Match-Point budget allocation preserving Vandal + Regen Shield + all 4 stars without forcing a downgrade to Bulldog."
+      ],
+      "moments": [
+        {
+          "moment_id": "R09_M01",
+          "timestamp_sec": 808.0,
+          "polarity": "mistake",
+          "mistake_id": "M01_AUTOPILOT_NO_INTENT",
+          "category": "Positioning & Macro",
+          "headline": "Dry-Swinging Mid 8s Into Match Point Carrying Spike + Cosmic Divide READY",
+          "what_happened": "At 13:26.0–13:27.5 (8 seconds after barriers dropped at 8-12 Match Point, 1 second after Reyna died making it 4v5), you dry-peeked the Mid archway with the Spike on your back, Cosmic Divide READY, all 4 stars unused, and your crosshair hugging the right doorway edge at neck level—getting instant 1-tapped by Fade's Phantom (159 HS, 0 shots fired, SPIKE CARRIER KILLED).",
+          "why_it_mattered": "Dying untraded in Mid 8 seconds into Match Point drops the Spike in contested territory, turns a 4v5 into a 3v5, and deletes 4 smokes + Cosmic Divide from your team's entire round.",
+          "better_choice": "The moment Reyna dies at 13:26.2 (4v5 on Match Point), halt behind Mid cover, drop the Spike safely or group with Fade/Cypher, and cast Cosmic Divide + smokes to manufacture an isolated site plant.",
+          "high_elo_approach": "As Spike-carrying Controller with a 7-point ultimate on Match Point, your life IS the win condition: zero dry untraded Mid ego-peeks—force defenders through your smokes and Cosmic Divide before taking a traded rifle fight.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_09/r09_e01_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_09/r09_e01_slowmo.mp4",
+          "annotated_frame_path": "output/leoplayz_test/annotated/r09_m01_annotated.png",
+          "annotation_spec": {
+            "timestamp_sec": 807.22,
+            "actual_point": [
+              0.5,
+              0.51
+            ],
+            "label_actual": "Reticle stuck on left doorframe + carrying Spike!",
+            "expected_point": [
+              0.536,
+              0.456
+            ],
+            "label_expected": "Wide head pre-aim (or hold cover & Cosmic Divide!)",
+            "boxes": [
+              {
+                "rect": [
+                  0.52,
+                  0.43,
+                  0.57,
+                  0.66
+                ],
+                "color": "red",
+                "label": "Enemy Fade 159 Phantom HS"
+              }
+            ],
+            "caption": "On 8-12 Match Point after losing Reyna (4v5), never dry-swing Mid carrying the Spike with Cosmic Divide and 4 stars unspent."
+          },
+          "coach_clip_id": "CLIP_ZASKO_ANGLE_HOLD"
+        },
+        {
+          "moment_id": "R09_M02",
+          "timestamp_sec": 845.0,
+          "polarity": "missed_opportunity",
+          "mistake_id": "M08_BLIND_UTIL_DUMP",
+          "category": "Utility & Teamplay",
+          "headline": "Teammates Forced to Entry 3v5 Into Dry Sightlines Without Controller Smokes",
+          "what_happened": "At 14:03–14:05.7 (spectating Fade during the 3v5 recovery), Fade and Cypher had to burn Nightfall + Prowlers + raw dry-peeks across multiple un-smoked sightlines to claw back the dropped Spike and trade Vyse and Phoenix.",
+          "why_it_mattered": "Even though Fade, Cypher, and Jett heroically won the 3v5 to reach 9-12, forcing teammates to take multi-angle dry duels without a single Astra smoke succeeds <15% of the time in Ascendant/Immortal.",
+          "better_choice": "Stay alive as second/third contact behind Fade so your 4 stars + Cosmic Divide turn late-round executes into isolated 1v1 post-plants.",
+          "high_elo_approach": "Controller survival value scales exponentially late in the round: an Astra alive at 0:45 with 2 regenerating Nebulas + Gravity Well pull dictates post-plant Spike denial automatically.",
+          "player_clip_path": "work/leoplayz_test/rounds/round_09/r09_e03_clip.mp4",
+          "slowmo_clip_path": "work/leoplayz_test/rounds/round_09/r09_e03_slowmo.mp4",
+          "coach_clip_id": "CLIP_DOPAI_BURST_DEAD"
+        }
+      ]
+    }
+  ],
+  "practice_plan": {
+    "daily_minutes": 35,
+    "focus_statement": "Eliminate pre-stop blue movement-error shots on elevation/close pockets (R4 1.53 deg, R7 3.30 deg) while locking in strict Controller gun-readiness and Buy-Phase Cosmic Divide triggers against enemy Operator economies.",
+    "drills": [
+      {
+        "drill_id": "D04_TARGET_CONFIRM_DM",
+        "name": "zasko III 300ms Target Confirmation & Perpendicular Pie-Slicing DM",
+        "why_assigned": "Directly fixes your #1 mechanical leak: firing 1–3 frames before dropping under the 27.5% deadzone when clearing stairs (R4 @ 04:58, 1.53 deg blue error vs. Vyse) or walking out of smokes without slicing 90-degree close pockets (R7 @ 09:13, 3.30 deg blue error vs. Chamber).",
+        "duration_min": 15,
+        "setup": "Keep Settings -> Video -> Stats -> Shooting Error = Graph Only enabled (already active on your HUD). Play 1 Guardian-only Deathmatch followed by 1 Vandal Deathmatch, consciously forbidding W+A or W+D on any corner peek.",
+        "protocol": [
+          "Slice every archway and stair elevation radially from closest 90-degree pocket to deepest using pure A or D steps—pre-elevate your reticle to 188cm above the top stair before stepping out.",
+          "Execute strictly: Peek -> Acquire Head -> Full Stop (<27.5% velocity) -> Fast Micro-Adjust -> Visually Confirm Reticle Overlap -> Click.",
+          "Audit your top-right Shooting Error Graph after every duel: zero tall blue movement-error bars allowed on shot 1."
+        ],
+        "pass_benchmark": "45%+ headshot rate in Guardian DM and >=90% pure orange shot-1 bars on your HUD Shooting Error Graph across 2 consecutive Deathmatches.",
+        "coach_clip_id": "CLIP_ZASKO_WHIFF"
+      },
+      {
+        "drill_id": "D08_PRE_ROUND_INTENT_LOOP",
+        "name": "OD26 Controller Gun-Readiness & Anti-Autopilot Intent Loop",
+        "why_assigned": "Directly eliminates dying dry in Mid 8s into Match Point with Spike + Cosmic Divide unused (R9 @ 13:28), mid-brawl Astral Form lockouts (R3 @ 03:53), and 8-second knife/TAB rotations during live 4v4 site hits (R6 @ 07:41–07:49).",
+        "duration_min": 10,
+        "setup": "Run in every Competitive match on Astra/Controller using the final 5 seconds of the Buy-Phase barrier countdown as your verbal trigger.",
+        "protocol": [
+          "Before barriers drop, state 3 things out loud: (1) Where my initial 2 stars bloom, (2) Which entry teammate I am trailing at 3–5m trade spacing, (3) Whether I am carrying Spike (if YES -> zero dry first-contact Mid swings).",
+          "Finish initial Astral Form placement BEFORE teammates cross the chokepoint; once killfeed contact starts, trigger pre-placed stars via world-view F/E/Q/C binds rather than re-opening Astral Form.",
+          "Hard-ban pressing TAB while any enemy remains alive, and re-equip Vandal 1.5s before every un-smoked doorway."
+        ],
+        "pass_benchmark": "Zero deaths with Spike + unused Controller utility in the first 20s of a round, and zero mid-round TAB/knife exposures across 3 full Ranked matches.",
+        "coach_clip_id": "CLIP_OD26_GAMESENSE"
+      },
+      {
+        "drill_id": "D13_BUY_PHASE_CHECKLIST",
+        "name": "5-Second 2026 Buy-Phase Team Sync & Anti-Operator Ultimate Trigger",
+        "why_assigned": "Directly fixes holding Cosmic Divide READY across 4 rounds against a 4,700–5,600 cr Chamber Operator/Headhunter (R4, R7, R8, R9), missing Jett's 2,250 cr broke state while holding 6,000 cr (R4), and the 3-Force / 2-Eco split at 5-11 (R5).",
+        "duration_min": 10,
+        "setup": "Open TAB in the first 5 seconds of every Competitive Buy Phase (keep your existing strong 3,550 cr Vandal + Regen Shield personal math!).",
+        "protocol": [
+          "Scan all 5 Ally Credits first: if you hold >=5,500 cr and an entry teammate sits <3,550 cr (like Jett at 2,250 cr in R4), call and drop a rifle; on critical deficits like 5-11, explicitly call 'All 5 force with Ults' or 'All 5 save to 2,000' so nobody splits 3/2.",
+          "Scan Enemy Chamber / Jett Credits + Ults: if enemy sniper has >=4,700 cr or Tour De Force READY and you have Cosmic Divide READY, immediately pre-call a barrier-drop Cosmic Divide wall to delete their Op sightline.",
+          "Never end a Match-Point round in the graveyard with Cosmic Divide uncast."
+        ],
+        "pass_benchmark": "100% 5-man buy synchronization (zero 3-force/2-eco splits) and 100% proactive Cosmic Divide deployment whenever facing a confirmed >=4,700 cr Operator economy.",
+        "coach_clip_id": "CLIP_KONPEKI_1TIP_GUN"
+      }
+    ]
+  }
+}

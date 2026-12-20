@@ -279,12 +279,37 @@ def list_candidate_valorant_streams(channel_url: str, fallback_json: Optional[Pa
     return candidates
 
 
+def parse_clip_window(window_str: str) -> Tuple[float, float]:
+    """
+    Parse 'MM:SS-MM:SS' or 'HH:MM:SS-HH:MM:SS' into (start_sec, duration_sec).
+    """
+    m = re.match(
+        r"^\s*((?:\d{1,2}:)?\d{1,2}:\d{2}(?:\.\d+)?)\s*-\s*((?:\d{1,2}:)?\d{1,2}:\d{2}(?:\.\d+)?)\s*$",
+        window_str,
+    )
+    if not m:
+        raise ValueError(f"Invalid --clip-window '{window_str}'. Expected MM:SS-MM:SS or HH:MM:SS-HH:MM:SS.")
+
+    def to_sec(tok: str) -> float:
+        parts = tok.split(":")
+        if len(parts) == 3:
+            return int(parts[0]) * 3600 + int(parts[1]) * 60 + float(parts[2])
+        return int(parts[0]) * 60 + float(parts[1])
+
+    s = to_sec(m.group(1))
+    e = to_sec(m.group(2))
+    if e <= s:
+        raise ValueError(f"--clip-window end ({e}s) must be greater than start ({s}s).")
+    return s, round(e - s, 2)
+
+
 def download_youtube_vod(
     url: str,
     output_mp4: Path,
     start_sec: Optional[float] = None,
     duration_sec: Optional[float] = None,
     max_height: int = 720,
+    max_duration_sec: float = 1500.0,
 ) -> Dict[str, Any]:
     """Download full YouTube VOD or surgical [start_sec, start_sec + duration_sec] slice."""
     output_mp4.parent.mkdir(parents=True, exist_ok=True)
@@ -292,12 +317,15 @@ def download_youtube_vod(
     info = items[0] if items else {}
     total_dur = float(info.get("duration") or 0.0)
 
-    # Guardrail from AGENTS.md: NEVER download a full multi-hour livestream!
-    if total_dur > 2400.0 and duration_sec is None:
+    # Enforce safety cap (default 25 min = 1500s) so multi-hour livestreams never hang a worker
+    if duration_sec is not None and max_duration_sec > 0 and duration_sec > max_duration_sec:
+        print(f"[GUARDRAIL] Clamping requested slice duration {duration_sec:.0f}s -> {max_duration_sec:.0f}s cap.")
+        duration_sec = max_duration_sec
+    elif total_dur > max(1800.0, max_duration_sec) and duration_sec is None:
         start_sec = start_sec if start_sec is not None else min(600.0, total_dur * 0.25)
-        duration_sec = 840.0
+        duration_sec = min(900.0, max_duration_sec)
         print(
-            f"[GUARDRAIL] Source is {total_dur/60:.1f} min livestream; clamping to 14-min slice starting at {start_sec:.0f}s."
+            f"[GUARDRAIL] Source is {total_dur/60:.1f} min livestream; clamping to {duration_sec/60:.1f}-min slice starting at {start_sec:.0f}s."
         )
 
     is_section_slice = start_sec is not None and duration_sec is not None
@@ -471,6 +499,8 @@ def main() -> None:
     ap.add_argument("--probe-dir", default=str(ROOT / "test_data" / "probes"), help="Output directory for probe JPEGs.")
     ap.add_argument("--start-sec", type=float, default=None, help="Start timestamp in seconds for surgical slice.")
     ap.add_argument("--duration-sec", type=float, default=None, help="Slice duration in seconds (e.g. 840 for 14 min).")
+    ap.add_argument("--clip-window", default=None, help="Optional MM:SS-MM:SS or HH:MM:SS-HH:MM:SS slice window.")
+    ap.add_argument("--max-duration-sec", type=float, default=1500.0, help="Hard max duration cap in seconds (default 1500 = 25m).")
     ap.add_argument("--max-height", type=int, default=720, help="Max video height for YouTube downloads (default 720).")
     ap.add_argument("--output", help="Destination MP4 path.")
     ap.add_argument("--meta-out", help="Optional JSON path to save source & ffprobe metadata.")
@@ -499,6 +529,11 @@ def main() -> None:
     out_mp4 = Path(args.output)
     src = args.url.strip()
 
+    start_sec = args.start_sec
+    duration_sec = args.duration_sec
+    if args.clip_window:
+        start_sec, duration_sec = parse_clip_window(args.clip_window)
+
     if Path(src).is_file():
         meta = ingest_local_vod(Path(src), out_mp4)
     elif "drive.google.com" in src:
@@ -507,9 +542,10 @@ def main() -> None:
         meta = download_youtube_vod(
             url=src,
             output_mp4=out_mp4,
-            start_sec=args.start_sec,
-            duration_sec=args.duration_sec,
+            start_sec=start_sec,
+            duration_sec=duration_sec,
             max_height=args.max_height,
+            max_duration_sec=args.max_duration_sec,
         )
     else:
         raise ValueError(f"Unrecognized URL or missing local file: {src}")
