@@ -1,6 +1,6 @@
 # Production Setup & Deployment Checklist â€” `https://valorantvod.duvera.app`
 
-Use this step-by-step runbook to deploy the **Valorant AI VOD Coach** web platform on Vercel (`valorantvod.duvera.app`), connect Supabase + Cloudflare R2 + Resend, and activate the 6-hour local Antigravity worker on your always-on machine.
+Use this step-by-step runbook to deploy the **Valorant AI VOD Coach** web platform on Vercel (`valorantvod.duvera.app`), connect Supabase + Cloudflare R2 + Resend, and activate the 6-hour local Gemini Neon worker on your always-on machine.
 
 ---
 
@@ -137,7 +137,7 @@ Use this step-by-step runbook to deploy the **Valorant AI VOD Coach** web platfo
 
 ---
 
-## 5. Local 6-Hour Antigravity Worker Setup (`worker/`)
+## 5. Local 6-Hour Gemini Neon Worker Setup (`worker/`)
 
 Your always-on local machine polls Supabase over outbound HTTPS every 6 hours â€” **zero router port-forwarding or inbound firewall rules required**.
 
@@ -146,10 +146,7 @@ Your always-on local machine polls Supabase over outbound HTTPS every 6 hours â€
    cp worker/.env.example worker/.env
    ```
    Fill in `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `R2_*`, `RESEND_API_KEY`, and optional `DISCORD_ADMIN_WEBHOOK_URL`.
-   Confirm your local Antigravity CLI (`agy`) is signed in:
-   ```bash
-   agy --version
-   ```
+   Set `AGENT_BACKEND=gemini` and put `VOD_GEMINI_API_KEY` only in the worker's private environment. Enable paid access to `gemini-4-neon`. Set `VOD_GEMINI_ENABLED=1` when ready for queue processing. Set it to 0 to pause new claims. The worker uses Extra High reasoning and can continue a truncated response. Check logs for a final STOP and verify the saved report. The model access check alone does not verify billing.
 2. **Run a Dry-Run Sanity Check (no network credentials required):**
    ```bash
    # Windows PowerShell
@@ -166,7 +163,7 @@ Your always-on local machine polls Supabase over outbound HTTPS every 6 hours â€
    # macOS / Linux
    ./.venv/bin/python worker/poll_queue.py --max-jobs 1
    ```
-   Open `https://valorantvod.duvera.app/admin` and confirm your worker heartbeat (`local-antigravity-worker-01`) appears green!
+   Open `https://valorantvod.duvera.app/admin` and confirm your worker heartbeat (`local-neon-worker-01`) appears green!
 4. **Install the 6-Hour Automatic Scheduler:**
    - **Windows (Task Scheduler â€” every 6 hours):**
      ```powershell

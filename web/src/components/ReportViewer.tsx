@@ -494,7 +494,9 @@ export function ReportViewer({
                   className="inline-flex items-center gap-1.5 rounded-lg border border-tactical-green/40 bg-tactical-green/15 px-3 py-1.5 text-xs font-bold text-emerald-300 hover:border-tactical-green"
                 >
                   <Download className="h-3.5 w-3.5" />
-                  Download Offline HTML
+                  {htmlDownloadUrl.split("?")[0].endsWith(".zip")
+                    ? "Download offline report (.zip)"
+                    : "Download Offline HTML"}
                 </a>
               ) : (
                 <button

@@ -192,6 +192,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-7xl px-5">
           valorantvod.duvera.app · Deterministic Valorant VOD Coaching Platform ·
           Not affiliated with Riot Games.
+          <Link href="/privacy" className="ml-3 text-tactical-cyan underline">Privacy</Link>
         </div>
       </footer>
     </main>

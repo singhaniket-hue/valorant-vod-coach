@@ -15,6 +15,8 @@ function getR2Client(): S3Client {
   const accountId = process.env.R2_ACCOUNT_ID!;
   return new S3Client({
     region: "auto",
+    // The browser supplies the body after the server signs the PUT.
+    requestChecksumCalculation: "WHEN_REQUIRED",
     endpoint: `https://${accountId}.r2.cloudflarestorage.com`,
     credentials: {
       accessKeyId: process.env.R2_ACCESS_KEY_ID!,

@@ -23,3 +23,6 @@ web/.env*.local
 worker/.env
 worker/.env*.local
 worker/worker.lock
+logs/worker_windows.log
+work/job_*/
+output/job_*/

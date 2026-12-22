@@ -27,7 +27,7 @@ $PyExe = if (Test-Path $VenvPy) { $VenvPy } else { (Get-Command python).Source }
 $WorkerScript = Join-Path $RepoRoot "worker\poll_queue.py"
 $LogFile = Join-Path $LogDir "worker_windows.log"
 
-$WrapperCmd = "`"$PyExe`" -u `"$WorkerScript`" >> `"$LogFile`" 2>&1"
+$WrapperCmd = "`"$PyExe`" -X utf8 -u `"$WorkerScript`" >> `"$LogFile`" 2>&1"
 $Action = New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$WrapperCmd`"" -WorkingDirectory $RepoRoot
 
 # Repeat every 6 hours indefinitely starting 2 minutes from registration

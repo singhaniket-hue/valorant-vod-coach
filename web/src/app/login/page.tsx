@@ -37,7 +37,7 @@ function LoginFormInner() {
       typeof window !== "undefined"
         ? window.location.origin
         : process.env.NEXT_PUBLIC_APP_URL || "https://valorantvod.duvera.app";
-    return `${origin}/auth/callback?next=/dashboard`;
+    return `${origin}/auth/callback`;
   }
 
   async function handleOAuth(provider: "discord" | "google") {

@@ -57,7 +57,7 @@ export function AdminClient({
       <section className="rounded-xl border border-tactical-border bg-tactical-surface p-5">
         <h2 className="mb-3 flex items-center gap-2 text-sm font-extrabold uppercase tracking-wider text-tactical-cyan">
           <Server className="h-4 w-4" />
-          Local Antigravity Worker Heartbeats
+          Coaching Worker Heartbeats
         </h2>
         {heartbeats.length === 0 ? (
           <p className="text-xs text-slate-400">
@@ -98,7 +98,7 @@ export function AdminClient({
                     Host: <strong className="text-slate-200">{hb.hostname || "local"}</strong>{" "}
                     · Backend:{" "}
                     <strong className="text-tactical-cyan">
-                      {hb.agent_backend || "antigravity"}
+                      {hb.agent_backend || "unknown"}
                     </strong>
                   </p>
                   <p className="mt-1 text-slate-400">
